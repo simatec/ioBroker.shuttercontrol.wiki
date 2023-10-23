@@ -773,34 +773,3 @@ bzw. mit ```true```aktiviert werden.*
 
 _[Zurück zum Anfang](#top)_
 
----
-
-
-[zurück zum Inhaltsverzeichnis]: #Inhalt
-[Grundlegendes]: #grundlegendes 
-[Installation]: #installation
-[Konfiguration]: #konfiguration
-[HAUPTEINSTELLUNGEN]: #haupteinstellungen
-[ZEIT-EINSTELLUNGEN]: #zeit-einstellungen
-[EXTRA-EINSTELLUNGEN]: #extra-einstellungen
-[Astro-Einstellungen]: #astro-einstellungen
-[Sommer-Einstellungen]: #sommer-einstellungen
-[Weihnachtseinstellungen]: #weihnachtseinstellungen
-[Urlaubs- und Feiertagseinstellungen]: #urlaubs--und-feiertagseinstellungen
-[Einstellungen Helligkeitssensor]: #einstellungen-helligkeitssensor
-[Schulferien Einstellungen]: #schulferien-einstellungen
-[Sonderzeiten]: #sonderzeiten
-[Extra-Einstellungen]: #extra-einstellungen
-[Alarm-Einstellungen]: #alarm-einstellungen
-[Rollladeneinstellungen]: #rollladeneinstellungen
-[Haupteinstellungen Rollladen]: #haupteinstellungen-rollladen
-[Sonnenschutz-Einstellungen]: #sonnenschutz-einstellungen
-[Extra-Einstellungen Rollladen]: #extra-einstellungen-rollladen
-[Rollladen-Einstellungen]: #rollladen-einstellungen
-[Alarm Einstellung]: #alarm-einstellung
-[Datenpunkte]: #datenpunkte
-[shuttercontrol.0.control]: #shuttercontrol0control
-[shuttercontrol.0.info]: #shuttercontrol0info
-[shuttercontrol.0.shutters]: #shuttercontrol0shutters
-
-_[Zurück zum Anfang](#top)_
