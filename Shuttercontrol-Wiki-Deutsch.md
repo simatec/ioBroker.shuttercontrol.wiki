@@ -173,6 +173,8 @@ kann hier eine globale Zeitverzögerung in Sekunden eingestellt werden.*
 
 
 _[Zurück zum Anfang](#top)_
+
+
 ---
 
 ### Sommer-Einstellungen
@@ -185,6 +187,8 @@ Unter [Rollladen-Einstellungen][] des jeweiligen Rolladens wird dann durch setze
 
 
 _[Zurück zum Anfang](#top)_
+
+
 ---
 
 ### Weihnachtseinstellungen
@@ -199,6 +203,8 @@ die gewünschte Rollladenposition festgelegt.
 
 
 _[Zurück zum Anfang](#top)_
+
+
 ---
 
 ### Urlaubs- und Feiertagseinstellungen
@@ -215,6 +221,8 @@ Hier kann z.Bsp. ein Datenpunkt aus dem iCal-Adapter verwenden werden, der im Ur
 
 
 _[Zurück zum Anfang](#top)_
+
+
 ---
 
 ### Einstellungen Helligkeitssensor
@@ -234,6 +242,8 @@ beim Punkt **Art der Steuerung für schließen (bzw. öffnen) des Rollladens**, 
 
 
 _[Zurück zum Anfang](#top)_
+
+
 ---
 
 ### Schulferien Einstellungen
@@ -246,6 +256,8 @@ Der Ferienbetrieb kann für jeden Bereich einzeln aktiviert werden.
 
 
 _[Zurück zum Anfang](#top)_
+
+
 ---
 
 ### Sonderzeiten
@@ -269,6 +281,8 @@ abgelaufen ist.*
 
 
 _[Zurück zum Anfang](#top)_
+
+
 ---
 
 ### Extra-Einstellungen
@@ -329,6 +343,8 @@ Der Frost Alarm wirkt sich nur dann direkt aus, wenn die aktivierten Rollos bere
 
 
 _[Zurück zum Anfang](#top)_
+
+
 ---
 
 ## Rollladeneinstellungen
@@ -473,7 +489,9 @@ bei Türen um durchgehen zu können.*
 
 
 
-_[Zurück zum Anfang](#top)_  
+_[Zurück zum Anfang](#top)_
+
+
 ---
 
 ### Sonnenschutz-Einstellungen
@@ -549,6 +567,8 @@ Ist kein Innensensor als Auslöser gewählt, dieses Feld leer lassen.
 
 
 _[Zurück zum Anfang](#top)_
+
+
 ---
 
 ### Extra-Einstellungen Rollladen
@@ -711,7 +731,10 @@ Button um **alle** Rollläden im Wohnbereich zu öffnen
 
 
 _[Zurück zum Anfang](#top)_
+
+
 ---
+
 
 ## shuttercontrol0info
 Datenpunkte zur Anzeige berechneter Werte und zur Überprüfung von konfigurierten
@@ -721,6 +744,8 @@ Zeiten:
 
 
 _[Zurück zum Anfang](#top)_
+
+
 ---
 
 
@@ -747,6 +772,8 @@ bzw. mit ```true```aktiviert werden.*
 
 
 _[Zurück zum Anfang](#top)_
+
+---
 
 
 [zurück zum Inhaltsverzeichnis]: #Inhalt
@@ -776,3 +803,4 @@ _[Zurück zum Anfang](#top)_
 [shuttercontrol.0.info]: #shuttercontrol0info
 [shuttercontrol.0.shutters]: #shuttercontrol0shutters
 
+_[Zurück zum Anfang](#top)_
