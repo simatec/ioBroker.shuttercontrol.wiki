@@ -18,10 +18,10 @@
 [![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_donateCC_LG.gif)](https://paypal.me/mk1676)
 
 
-***
+---
 
 
-## Grundlegendes
+# Grundlegendes
 
 >:grey_exclamation: Die Anleitung ist gültig für Version stable 1.6.2 :grey_exclamation:
 
@@ -55,14 +55,14 @@ anbieten, können unter Verwendung von zwei Rollladenobjekten mit gleicher Param
 werden.
 
 
-***
+---
 
 
-## Installation
+# Installation
 Der Adapter befindet sich im "stable" Verwahrungsort von ioBroker. Im Reiter "Adapter" wird dann 
 "shuttercontrol" ausgewählt und über (+) eine Instanz des Shuttercontrol-Adapters erzeugt.
 
-## Konfiguration
+# Konfiguration
 Nach der Erstellung der Instanz öffnet sich automatisch das Konfigurationsfenster mit den 
 Reitern HAUPTEINSTELLUNGEN, ZEIT-EINSTELLUNGEN und EXTRA-EINSTELLUNGEN.
 
@@ -70,17 +70,17 @@ Reitern HAUPTEINSTELLUNGEN, ZEIT-EINSTELLUNGEN und EXTRA-EINSTELLUNGEN.
 also bevor Rollläden über den Bleistift in den HAUPTEINSTELLUNGEN hinzugefügt werden.
 
 
-***
+---
 
 
-### HAUPTEINSTELLUNGEN
+## HAUPTEINSTELLUNGEN
 
 
 ![main](img/main.png)
 ---
 >:point_right: Über das Fragezeichen oben rechts (7), kann die Dokumentation auf github erreicht werden.
 
-#### Adapterkonfiguration sichern oder hochladen
+### Adapterkonfiguration sichern oder hochladen
 
 Oben rechts kann mit klicken auf den Pfeil nach unten(9) die Adapterkonfiguration als .json Datei gesichert werden.  
 Mit klicken auf den Pfeil nach oben (8) kann eine vorhandene Adapterkonfiguration im .json Format hochgeladen werden.
@@ -89,10 +89,10 @@ Mit klicken auf den Pfeil nach oben (8) kann eine vorhandene Adapterkonfiguratio
 _[Zurück zum Anfang](#top)_
 
 
-***
+---
 
 
-### ZEIT-EINSTELLUNGEN
+## ZEIT-EINSTELLUNGEN
 Hier werden grundlegende Zeit- bzw. Astro Einstellungen vorgenommen, die später in
 den [Rollladeneinstellungen][] für jeden Rollladen verwendet werden.
 
@@ -102,7 +102,7 @@ und **Sonntags** immer zur eingestellten Zeit der **Arbeitswoche** :heavy_exclam
 
 ![timeSettings](img/timeSettings.png)
 
-#### Einstellungen für den Wohnbereich, Schlafbereich und Kinderbereich
+### Einstellungen für den Wohnbereich, Schlafbereich und Kinderbereich
 Über Dropdown werden die einzelnen Einstellungen geöffnet. Die Beschreibung ist exemplarisch für den Wohnbereich beschrieben und gilt analog
 für alle Bereiche.
 
@@ -146,13 +146,13 @@ Zeitpunkt dieses Sonnenstandes (am 21.12.) eingestellt werden.
 _[Zurück zum Anfang](#top)_
 
 
-***
+---
 
-### EXTRA-EINSTELLUNGEN
+## EXTRA-EINSTELLUNGEN
 
 ![KonfigExtra](img/KonfigExtra.png)
 
-#### Astro-Einstellungen
+### Astro-Einstellungen
 
 ![extraSettingsAstro](img/ExtraSettingsAstro.png)
 
@@ -175,7 +175,7 @@ kann hier eine globale Zeitverzögerung in Sekunden eingestellt werden.*
 _[Zurück zum Anfang](#top)_
 ---
 
-#### Sommer-Einstellungen
+### Sommer-Einstellungen
 
 ![extraSettingsSummer](img/ExtraSettingsSummer.png)
 
@@ -187,7 +187,7 @@ Unter [Rollladen-Einstellungen][] des jeweiligen Rolladens wird dann durch setze
 _[Zurück zum Anfang](#top)_
 ---
 
-#### Weihnachtseinstellungen
+### Weihnachtseinstellungen
 
 ![extraSettingsChristmas](img/ExtraSettingsChristmas.png)
 
@@ -201,7 +201,7 @@ die gewünschte Rollladenposition festgelegt.
 _[Zurück zum Anfang](#top)_
 ---
 
-#### Urlaubs- und Feiertagseinstellungen
+### Urlaubs- und Feiertagseinstellungen
 
 ![extraSettingsHolidays](img/ExtraSettingsHolidays.png)
 
@@ -217,7 +217,7 @@ Hier kann z.Bsp. ein Datenpunkt aus dem iCal-Adapter verwenden werden, der im Ur
 _[Zurück zum Anfang](#top)_
 ---
 
-#### Einstellungen Helligkeitssensor
+### Einstellungen Helligkeitssensor
 
 ![extraSettingsBrightnesssensor](img/ExtraSettingsBrightnesssensor.png)
 
@@ -236,7 +236,7 @@ beim Punkt **Art der Steuerung für schließen (bzw. öffnen) des Rollladens**, 
 _[Zurück zum Anfang](#top)_
 ---
 
-#### Schulferien Einstellungen
+### Schulferien Einstellungen
 
 ![extraSettingsSchoolholidays](img/ExtraSettingsSchoolholidays.png)
 
@@ -248,7 +248,7 @@ Der Ferienbetrieb kann für jeden Bereich einzeln aktiviert werden.
 _[Zurück zum Anfang](#top)_
 ---
 
-#### Sonderzeiten
+### Sonderzeiten
 
 ![extraSettingsSonder](img/ExtraSettingsSonder.png)
 
@@ -271,7 +271,7 @@ abgelaufen ist.*
 _[Zurück zum Anfang](#top)_
 ---
 
-#### Extra-Einstellungen
+### Extra-Einstellungen
 
 ![extraSettingsExtra](img/ExtraSettingsExtra.png)
 
@@ -292,7 +292,7 @@ Hier kann die Postition der Rolllläden in 5er oder 10er Schritten gerundet werd
 **Objekt ID des Triggers für den Kinderbereich (Auto):** *Mit diesem Auslöser wird der Automodus des Kinderbereichs aktiviert.*
 
 ---
-#### Alarm-Einstellungen
+### Alarm-Einstellungen
 
 ![extraSettingsAlarm](img/ExtraSettingsAlarm.png)
 
@@ -331,7 +331,7 @@ Der Frost Alarm wirkt sich nur dann direkt aus, wenn die aktivierten Rollos bere
 _[Zurück zum Anfang](#top)_
 ---
 
-### Rollladeneinstellungen
+## Rollladeneinstellungen
 
 
 ![main1](img/main1.png)
@@ -376,7 +376,7 @@ jeder Rollladen einzeln weiter konfiguriert.
 
 ---
 
-#### Haupteinstellungen Rollladen
+### Haupteinstellungen Rollladen
 
 ![mainShutter.png](img/mainShutter.png)
 
@@ -476,7 +476,7 @@ bei Türen um durchgehen zu können.*
 _[Zurück zum Anfang](#top)_  
 ---
 
-#### Sonnenschutz-Einstellungen
+### Sonnenschutz-Einstellungen
 ![sunProtect](img/mainSunprotect.png)
 
 **Art der Sonnenschutzsteuerung:**  
@@ -551,11 +551,11 @@ Ist kein Innensensor als Auslöser gewählt, dieses Feld leer lassen.
 _[Zurück zum Anfang](#top)_
 ---
 
-#### Extra-Einstellungen Rollladen
+### Extra-Einstellungen Rollladen
 
 ![mainExtra](img/mainExtra.png)
 
-##### Rollladen-Einstellungen
+### Rollladen-Einstellungen
 
 ![mainExtraShutterSettings](img/mainExtraShutterSettings.png)
 
@@ -575,7 +575,7 @@ Position gefahren.
 > :point_right: Dies funktioniert nur, wenn der Aussperrschutz nicht auf "Aus" steht! 
 
 
-##### Weihnachtseinstellungen
+### Weihnachtseinstellungen
 
 ![mainExtraChristmas](img/mainExtraChristmas.png)
 
@@ -593,7 +593,7 @@ eingestellt.
 > verwendet werden.  
 > :point_right: Diese beiden Optionen sind auch unabhängig von den Weihnachtseinstellungen verwendbar.
 
-##### Sonnenschutz-Einstellungen
+### Sonnenschutz-Einstellungen
 
 ![mainExtraSun](img/mainExtraSun.png)
 
@@ -614,7 +614,7 @@ automatisch angefahrenen, setzt die Automatik aus!
 
 > :point_right: Wird der Rollladen manuell in die konfigurierte Höhe für öffnen, schließen oder Sonnenschutz gefahren, bleibt die Automatik allerdings bestehen.
 
-##### Extra-Einstellungen
+### Extra-Einstellungen
 ![mainExtraExtra](img/mainExtraExtra.png)
 
 **Rollladen Verzögerung bei Fenster öffnen (s)** *Parameter um das Öffnen des Rollladens zu verzögern, nachdem das Fenster/Türe geöffnet wurde (in Sekunden)*
@@ -623,7 +623,7 @@ automatisch angefahrenen, setzt die Automatik aus!
 
 **In Zwischenposition fahren und später komplett schliessen** *Bei Aktivierung wird **Rollladenhöhe in der Zwischenposition** sichtbar. Der Rollladen fährt dann beim Schließen in die eingestellte Zwischenposition und schließt später komplett*
 
-##### Alarm Einstellung
+### Alarm Einstellung
 ![mainExtraAlarm](img/mainExtraAlarm.png)
 
 Hier werden die über [Alarm-Einstellungen][] vordefinierten Alarme für den aktuellen Rollladen aktiviert oder deaktiviert. 
@@ -633,9 +633,9 @@ Hier werden die über [Alarm-Einstellungen][] vordefinierten Alarme für den akt
 _[Zurück zum Anfang](#top)_
 
 
-***
+---
 
-## Datenpunkte
+# Datenpunkte
 Shuttercontrol legt verschiedene Datenpunkte unter folgenden Ordnern an:
 * shuttercontrol.x.control
 * shuttercontrol.x.info
@@ -644,7 +644,7 @@ Shuttercontrol legt verschiedene Datenpunkte unter folgenden Ordnern an:
 > :point_right: x steht für die jeweilig installierte Instanz
 
 ---
-### shuttercontrol0control
+## shuttercontrol0control
 
 ![datapointscontrol](img/datapointscontrol.png)
 
@@ -713,7 +713,7 @@ Button um **alle** Rollläden im Wohnbereich zu öffnen
 _[Zurück zum Anfang](#top)_
 ---
 
-### shuttercontrol0info
+## shuttercontrol0info
 Datenpunkte zur Anzeige berechneter Werte und zur Überprüfung von konfigurierten
 Zeiten:
 
@@ -724,7 +724,7 @@ _[Zurück zum Anfang](#top)_
 ---
 
 
-### shuttercontrol0shutters
+## shuttercontrol0shutters
 ![datapointsshutters](img/datapointsshutters.png)
 
 * autoDown  
