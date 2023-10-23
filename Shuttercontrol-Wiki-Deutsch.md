@@ -86,8 +86,7 @@ Oben rechts kann mit klicken auf den Pfeil nach unten(9) die Adapterkonfiguratio
 Mit klicken auf den Pfeil nach oben (8) kann eine vorhandene Adapterkonfiguration im .json Format hochgeladen werden.
 
 
-* [zurück zum Inhaltsverzeichnis][]
----
+_[Zurück zum Anfang](#top)_
 
 
 ***
@@ -144,8 +143,7 @@ Stand noch nicht überschritten hat, muss diese Zeit auf den spätesten
 Zeitpunkt dieses Sonnenstandes (am 21.12.) eingestellt werden.
 
 
-* [zurück zum Inhaltsverzeichnis][]
----
+_[Zurück zum Anfang](#top)_
 
 
 ***
@@ -174,7 +172,7 @@ um den sich die Rollladenfahrten von der in der [Zeit-Einstellungen][] ausgewäh
 kann hier eine globale Zeitverzögerung in Sekunden eingestellt werden.*
 
 
-* [zurück zum Inhaltsverzeichnis][]
+_[Zurück zum Anfang](#top)_
 ---
 
 #### Sommer-Einstellungen
@@ -186,7 +184,7 @@ kann hier eine globale Zeitverzögerung in Sekunden eingestellt werden.*
 Unter [Rollladen-Einstellungen][] des jeweiligen Rolladens wird dann durch setzen der Checkbox bei ```Rollladen im Sommer nicht schließen``` verhindert, das dieser Rollladen im Sommer schließt.
 
 
-* [zurück zum Inhaltsverzeichnis][]
+_[Zurück zum Anfang](#top)_
 ---
 
 #### Weihnachtseinstellungen
@@ -200,7 +198,7 @@ die zu dieser Zeit gewünschte Funktion eingeschaltet und
 die gewünschte Rollladenposition festgelegt.
 
 
-* [zurück zum Inhaltsverzeichnis][]
+_[Zurück zum Anfang](#top)_
 ---
 
 #### Urlaubs- und Feiertagseinstellungen
@@ -216,7 +214,7 @@ die gewünschte Rollladenposition festgelegt.
 Hier kann z.Bsp. ein Datenpunkt aus dem iCal-Adapter verwenden werden, der im Urlaubsfall den Wert ```true``` liefert und damit die Rollläden zu den Wochenendzeiten fahren lässt.
 
 
-* [zurück zum Inhaltsverzeichnis][]
+_[Zurück zum Anfang](#top)_
 ---
 
 #### Einstellungen Helligkeitssensor
@@ -235,7 +233,7 @@ beim Punkt **Art der Steuerung für schließen (bzw. öffnen) des Rollladens**, 
 **Objekt-ID des Helligkeitssensors** *Der Verweis auf den Helligkeitssensor, z.B. von einer Wetterstation oder von einem Bewegungsmelder im Außenbereich oder separaten Helligkeitssensor*
 
 
-* [zurück zum Inhaltsverzeichnis][]
+_[Zurück zum Anfang](#top)_
 ---
 
 #### Schulferien Einstellungen
@@ -247,7 +245,7 @@ Die Rollläden öffnen dann in der Ferienzeit zu den eingestellten Zeiten für d
 Der Ferienbetrieb kann für jeden Bereich einzeln aktiviert werden.
 
 
-* [zurück zum Inhaltsverzeichnis][]
+_[Zurück zum Anfang](#top)_
 ---
 
 #### Sonderzeiten
@@ -270,7 +268,7 @@ bei **Rollladen spät schließen** separat aktiviert bzw. falls nicht gewünscht
 abgelaufen ist.*
 
 
-* [zurück zum Inhaltsverzeichnis][]
+_[Zurück zum Anfang](#top)_
 ---
 
 #### Extra-Einstellungen
@@ -330,7 +328,7 @@ Beim deaktivieren der einzelnen Alarme wird aber auf folgende Priorität geachte
 Der Frost Alarm wirkt sich nur dann direkt aus, wenn die aktivierten Rollos bereits geschlossen sind (Gefahr von Festfrieren des Rollos). Wenn der Frostalarm bei noch offenem Rollladen ausgelöst wird, fährt der Rollladen beim Schliessen automatisch nur auf die für Frostalarm eingestelle Höhe. 
 
 
-* [zurück zum Inhaltsverzeichnis][]
+_[Zurück zum Anfang](#top)_
 ---
 
 ### Rollladeneinstellungen
@@ -475,7 +473,7 @@ bei Türen um durchgehen zu können.*
 
 
 
-* [zurück zum Inhaltsverzeichnis][]  
+_[Zurück zum Anfang](#top)_  
 ---
 
 #### Sonnenschutz-Einstellungen
@@ -550,7 +548,7 @@ Die Hysterese ist der Unterschied zwischen dem oberen Temperaturwert, bei dem di
 Ist kein Innensensor als Auslöser gewählt, dieses Feld leer lassen.
 
 
-* [zurück zum Inhaltsverzeichnis][]
+_[Zurück zum Anfang](#top)_
 ---
 
 #### Extra-Einstellungen Rollladen
@@ -632,8 +630,7 @@ Hier werden die über [Alarm-Einstellungen][] vordefinierten Alarme für den akt
 
 
 
-* [zurück zum Inhaltsverzeichnis][]
----
+_[Zurück zum Anfang](#top)_
 
 
 ***
@@ -713,7 +710,7 @@ Button um **alle** Rollläden im Wohnbereich zu öffnen
 *Button um die Rollläden im Schlafbereich in die Sonnenschutzposition zu fahren*
 
 
-* [zurück zum Inhaltsverzeichnis][]
+_[Zurück zum Anfang](#top)_
 ---
 
 ### shuttercontrol0info
@@ -723,7 +720,7 @@ Zeiten:
 ![datapointsinfo](img/datapointsinfo.png)
 
 
-* [zurück zum Inhaltsverzeichnis][]
+_[Zurück zum Anfang](#top)_
 ---
 
 
@@ -749,7 +746,7 @@ bzw. mit ```true```aktiviert werden.*
 bzw. mit ```true```aktiviert werden.*
 
 
-* [zurück zum Inhaltsverzeichnis][]
+_[Zurück zum Anfang](#top)_
 
 
 [zurück zum Inhaltsverzeichnis]: #Inhalt
