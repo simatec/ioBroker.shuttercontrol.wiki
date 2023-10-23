@@ -12,7 +12,7 @@
 [![](https://img.shields.io/static/v1?label=Sponsor&message=%E2%9D%A4&logo=GitHub&color=%23fe8e86)](https://github.com/sponsors/simatec)
 
 
-**Wenn Ihnen der Adapter gefällt, denken Sie bitte über eine Spende nach:**
+**If you like the adapter, please consider making a donation:**
   
 [![paypal](https://www.paypalobjects.com/en_US/DK/i/btn/btn_donateCC_LG.gif)](https://paypal.me/mk1676)
 
@@ -20,729 +20,732 @@
 ---
 
 
-# Grundlegendes
+# Basics
 
->:grey_exclamation: Die Anleitung ist gültig ab Version stable 1.6.2 :grey_exclamation:
+>:grey_exclamation: The manual is valid from version stable 1.6.2 :grey_exclamation:
 
-Shuttercontrol ist ein Adapter für eine sehr umfangreiche Steuerung von Rollläden,
-Jalousien oder Markisen und umfasst sowohl die automatische Beschattung als auch
-die nächtliche Verdunklung.
+Shuttercontrol is an adapter for a very comprehensive control of roller shutters,
+blinds or awnings and includes both the automatic shading and the nightly
+the night-time darkening.
 
->:point_right: Der Einfachheit halber wird hier nur von Rollläden gesprochen.
+>:point_right: For the sake of simplicity, only roller shutters are mentioned here.
 
-Für die Steuerung stehen sehr viele einstellbare Parameter zur Verfügung, z.Bsp.:
-* drei unterschiedlich globale Timer für z.B. Wohn-, Schlaf- und Kinderbereich,
-* diverse Sonnenstandsabhängige Parameter die individuell je Rollladen eingestellt
-werden können,
-* Trigger für Tür-/Fenstersensoren die einem Aussperrschutz dienen oder ein automatisches
-Öffnen zu einem individuellen Level bei Öffnen der Tür oder des Fensters dienen,
-* verschiedene einstellbare Parameter für Beschattung in Abhängigkeit von z.B.
-Innentemperatur, Außentemperatur, Helligkeit, Hitzesensor o.ä.,
-* Einbeziehung des Sonnenstands um nur Räume zu verdunkeln, die tatsächlich beschienen
-werden.
+A large number of adjustable parameters are available for the control, for example:
+* three different global timers for e.g. living room, bedroom and children's area,
+* various sun position-dependent parameters that can be set individually for each roller shutter.
+can be set individually for each roller shutter,
+* Triggers for door/window sensors that serve as lock-out protection or automatic opening at an individual level.
+opening at an individual level when the door or window is opened,
+* Various adjustable parameters for shading depending on e.g.
+inside temperature, outside temperature, brightness, heat sensor or similar,
+* Inclusion of the position of the sun in order to only darken rooms that are actually shaded.
+are illuminated.
 
-Alle Konfigurationsdatenpunkte sind bereits mit Beispielen voreingestellt, so dass
-der Adapter nach Installation und Eingabe von den IDs der Rollladen Aktoren schnell
-betriebsbereit ist.
+All configuration data points are already preset with examples so that
+the adapter is quickly ready for use after installing and entering the IDs of the shutter
+ready for operation.
 
-Die weitere Konfiguration dient dann der Anpassung an persönliche Wünsche.
+The further configuration is then used to adapt to personal wishes.
 
-> Shuttercontrol kann Aktoren nur über die Position wie z.B. LEVEL mit Werten
-von 0 bis 100 respektive 0-255 steuern. Das jeweilige Rollladen- oder Jalousietiming muss vom
-Aktor übernommen werden. Jalousie Aktoren, welche je ein Objekt für "Höhe" und "Lamellenwinkel"
-anbieten, können unter Verwendung von zwei Rollladenobjekten mit gleicher Parametrierung verwendet 
-werden.
+> Shuttercontrol can only control actuators via the position, e.g. LEVEL, with values of
+from 0 to 100 or 0-255 respectively. The respective shutter or blind timing must be taken over by the actuator.
+be taken over by the actuator. Blind actuators that offer one object each for "height" and "slat angle" can be controlled using two blinds.
+can be used with two shutter objects with the same parameterisation. 
+be used.
 
 
 ---
 
 
 # Installation
-Der Adapter befindet sich im "stable" Verwahrungsort von ioBroker. Im Reiter "Adapter" wird dann 
-"shuttercontrol" ausgewählt und über (+) eine Instanz des Shuttercontrol-Adapters erzeugt.
+The adapter is located in the "stable" repository of ioBroker. In the "Adapter" tab 
+"shuttercontrol" is selected and an instance of the shuttercontrol adapter is created via (+).
 
-# Konfiguration
-Nach der Erstellung der Instanz öffnet sich automatisch das Konfigurationsfenster mit den 
-Reitern HAUPTEINSTELLUNGEN, ZEIT-EINSTELLUNGEN und EXTRA-EINSTELLUNGEN.
+# Configuration
+After the creation of the instance, the configuration window opens automatically with the 
+tabs MAIN SETTINGS, TIME SETTINGS and EXTRA SETTINGS.
 
->:point_right: Die Reiter [Zeit-Einstellungen][] und [Extra-Einstellungen][] sollten zuerst bearbeitet werden, 
-also bevor Rollläden über den Bleistift in den HAUPTEINSTELLUNGEN hinzugefügt werden.
+>:point_right: The [Time Settings][] and [Extra Settings][] tabs should be edited first, 
+i.e. before shutters are added via the pencil in the MAIN SETTINGS.
 
 
 ---
 
 
-## HAUPTEINSTELLUNGEN
+## MAIN SETTINGS
 
 
 ![main](img/main.png)
 ---
->:point_right: Über das Fragezeichen oben rechts (7), kann die Dokumentation auf github erreicht werden.
+>:point_right: The documentation on github can be accessed via the question mark at the top right (7).
 
-### Adapterkonfiguration sichern oder hochladen
+### Save or upload adapter configuration
 
-Oben rechts kann mit klicken auf den Pfeil nach unten(9) die Adapterkonfiguration als .json Datei gesichert werden.  
-Mit klicken auf den Pfeil nach oben (8) kann eine vorhandene Adapterkonfiguration im .json Format hochgeladen werden.
+Click on the arrow pointing downwards (9) in the top right-hand corner to save the adapter configuration as a .json file.  
+Click on the up arrow (8) to upload an existing adapter configuration in .json format.
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
 
 ---
 
 
-## ZEIT-EINSTELLUNGEN
-Hier werden grundlegende Zeit- bzw. Astro Einstellungen vorgenommen, die später in
-den [Rollladeneinstellungen][] für jeden Rollladen verwendet werden.
+## TIME SETTINGS
+Basic time or Astro settings are made here, which are later used in the [Shutter settings][] for each shutter.
+the [Shutter settings][] for each shutter.
 
->:heavy_exclamation_mark: Shuttercontrol schließt Rollläden **Freitags** immer zur eingestellten Zeit vom **Wochenende**  
-und **Sonntags** immer zur eingestellten Zeit der **Arbeitswoche** :heavy_exclamation_mark:
+>:heavy_exclamation_mark: Shuttercontrol always closes shutters **Friday** at the set time of the **weekend**.  
+and **Sundays** always at the set time of the **working week** :heavy_exclamation_mark:
 
 
 ![timeSettings](img/timeSettings.png)
 
-### Einstellungen für den Wohnbereich, Schlafbereich und Kinderbereich
-Über Dropdown werden die einzelnen Einstellungen geöffnet. Die Beschreibung ist exemplarisch für den Wohnbereich beschrieben und gilt analog
-für alle Bereiche.
+### Settings for the living area, sleeping area and children's area
+The individual settings are opened via dropdown. The description is given as an example for the living area and applies analogously to all areas.
+for all areas.
 
->:point_right: Natürlich muss diese Kategorisierung nicht zwingend für einen Wohn-, Schlaf- oder
-Kinderbereich genutzt werden, sondern ermöglicht drei Bereiche im Gebäude mit unterschiedlichen Fahrzeiten der Rollläden zu definieren.
+>:point_right: Of course, this categorisation does not necessarily have to be used for a living, sleeping or children's area.
+children's area, but makes it possible to define three areas in the building with different movement times of the roller shutters.
 
-**Art der Automatiksteuerung für den Wohnbereich**
+**Type of automatic control for the living area**
 
-über Pulldown wird gewählt zwischen:
+Pulldown is used to select between:
 
-* **Nur die Zeit Wohnbereich:**  
-*Die Rollläden werden ausschließlich zeitgesteuert gefahren.*  
+* **Living area time only:**  
+*The roller shutters are only operated time-controlled.  
 
-* **Zeit Wohnbereich mit Sonnenauf- & Sonnenuntergang:**  
-*Die Rollläden werden nach Sonnenauf- und Sonnenuntergang gesteuert, jedoch fahren nicht  
-vor der frühesten Zeit hoch und nicht nach der spätesten Zeit herunter.*  
+* Time living area with sunrise & sunset.  
+*The roller shutters are controlled according to sunrise and sunset, but do not go up  
+up before the earliest time and not down after the latest time.  
 
-* **Zeit Wohnbereich mit Golden Hour:**  
-*Analog zu dem Sonnenauf- und Sonnenuntergang, jedoch mit dem Beginn und Ende der "Golden Hour" als Referenz*  
+* **Time living area with Golden Hour:**  
+*Analogous to the sunrise and sunset, but with the beginning and end of the "Golden Hour" as a reference.  
 
-**Schließen der Rollläden in der Arbeitswoche:** *Übliche Zeit für die Verdunklung während der Woche*
+**Closing the shutters during the working week:** *Customary time for darkening during the week*.
 
-**früheste Zeit für das hochfahren in der Woche:** *zu dieser Zeit fahren die Rollläden in der Woche frühestens hoch*
+**Earliest time for raising during the week:** *This is the earliest time for raising the shutters during the week.
 
-**späteste Zeit für das hochfahren in der Woche:** *zu dieser Zeit fahren die Rollläden in der Woche spätestens hoch*
+**Latest time for raising during the week:** *This is the latest time at which the roller shutters will be raised during the week*.
 
-**Zeitverzögerung für das versetzte Fahren der Rollläden (Sekunden):** *Abstand zwischen den einzelnen Rollladenfahrten  
-dieses Bereichs um z.Bsp. Funkstörungen zu vermeiden, oder den Anschein zu erwecken, sie würden manuell gefahren.*
+**Time delay for the staggered raising of the roller shutters (seconds):** *Distance between the individual raising of the roller shutters  
+of this range, e.g. to avoid radio interference or to give the impression that they are being moved manually.
 
-**Schließen der Rollläden am Wochenende:** *Übliche Zeit für die Verdunklung am Wochenende **und** an Feiertagen*
+**Closing of roller shutters at weekends:** *Customary time for darkening at weekends **and** on public holidays.
 
-**früheste Zeit für das hochfahren am Wochenende:** *zu dieser Zeit fahren die Rollläden am Wochenende **und** an Feiertagen frühestens hoch*
+**Earliest time for raising at weekends:** *This is the earliest time at which the shutters are raised at weekends **and** on public holidays.
 
-**späteste Zeit für das hochfahren am Wochenende:** *zu dieser Zeit fahren die Rollläden am Wochenende **und** an Feiertagen spätestens hoch*  
+**Latest time for raising at the weekend:** *At this time the roller shutters are raised at the weekend **and** at the latest on public holidays*.  
   
->:point_right: Sollen Rollläden niemals hochfahren, wenn die Sonne einen bestimmten 
-Stand noch nicht überschritten hat, muss diese Zeit auf den spätesten
-Zeitpunkt dieses Sonnenstandes (am 21.12.) eingestellt werden.
+>:point_right: If roller shutters are never to be raised if the sun has not yet exceeded a certain 
+has not yet passed a certain position, this time must be set to the latest
+time of this sun position (on 21.12.).
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
 
 ---
 
-## EXTRA-EINSTELLUNGEN
+## EXTRA SETTINGS
 
-![KonfigExtra](img/KonfigExtra.png)
+![ConfigExtra](img/ConfigExtra.png)
 
-### Astro-Einstellungen
+### Astro settings
 
 ![extraSettingsAstro](img/ExtraSettingsAstro.png)
 
-**Breiten- und Längengrad:** *Breiten- und Längengrad übernimmt Shuttercontrol aus den ioBroker Systemeinstellungen.  
-Shuttercontrol berechnet anhand dieser Werte den Sonnenstand.*
+**Latitude and longitude:** *Shuttercontrol takes the latitude and longitude from the ioBroker system settings.  
+Shuttercontrol uses these values to calculate the position of the sun.
 
-**Beenden der Sonnenschutzfunktion mit Sonnenhöhe (Elevation):** *Sobald die Sonne die hier eingestellte Höhe  
-unterschreitet, endet die Beschattung durch Shuttercontrol.*
+**Exiting the sun protection function with sun height (elevation):** *As soon as the sun falls below the height set here, the shading ends.  
+the shading by Shuttercontrol ends.
 
->:point_right: Evtl. vorhandene vorzeitige Beschattung durch Bebauung oder hohe Bäume,
-kann hiermit berücksichtigt werden und die Beschattungsautomatik früher beenden.
+>:point_right: Possibly existing premature shading due to buildings or high trees,
+can be taken into account here and end the automatic shading earlier.
 
-**Zeitverzögerung beim Hochfahren bzw. für das Herunterfahren (Minuten):** *Hier kann ein +/- Offset eingegeben werden,  
-um den sich die Rollladenfahrten von der in der [Zeit-Einstellungen][] ausgewählten Art der Automatiksteuerung verschieben soll.*
+**Time delay for raising or lowering (minutes):** *A +/- offset can be entered here,  
+by which the shutter movements should be delayed from the type of automatic control selected in [Time settings][].
 
-**Zeitverzögerung für das versetzte Fahren der Rollläden (Sekunden):** *Damit nicht alle Rollläden gleichzeitig fahren,  
-kann hier eine globale Zeitverzögerung in Sekunden eingestellt werden.*
+**Time delay for staggered shutter movement (seconds):** *To prevent all shutters from moving at the same time,  
+a global time delay in seconds can be set here.
 
 
-_[Zurück zum Anfang](#top)_
-
+_[Back to top](#top)_
 
 ---
 
-### Sommer-Einstellungen
+### Summer settings
 
 ![extraSettingsSummer](img/ExtraSettingsSummer.png)
 
-**Beginn des Sommers** und **Ende des Sommers:** *Hier kann der Beginn bzw. Ende des Sommers nach eigenen Wünschen festgelegt werden.*
+**Start of summer** and **End of summer:** *Here the start or end of summer can be set according to your own wishes.
 
-Unter [Rollladen-Einstellungen][] des jeweiligen Rolladens wird dann durch setzen der Checkbox bei ```Rollladen im Sommer nicht schließen``` verhindert, das dieser Rollladen im Sommer schließt.
+Under [Shutter settings][] of the respective shutter, setting the checkbox at ``Do not close shutter in summer`` prevents this shutter from closing in summer.
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
 
 ---
 
-### Weihnachtseinstellungen
+### Christmas settings
 
 ![extraSettingsChristmas](img/ExtraSettingsChristmas.png)
 
-**Beginn der Weihnachtszeit** und **Ende der Weihnachtszeit:** *Hier kann der Beginn bzw. Ende der Weihnachtszeit nach eigenen Wünschen festgelegt werden.*
+**Start of the Christmas period** and **End of the Christmas period:** *Here, the start or end of the Christmas period can be set according to your own wishes.
 
-Unter [Extra-Einstellungen Rollladen][] Weihnachsteinstellungen wird
-die zu dieser Zeit gewünschte Funktion eingeschaltet und
-die gewünschte Rollladenposition festgelegt.
+Under [Extra settings for roller shutters][] Christmas settings
+the function desired at this time is switched on and
+the desired roller shutter position.
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
 
 ---
 
-### Urlaubs- und Feiertagseinstellungen
+### Holiday and public holiday settings
 
 ![extraSettingsHolidays](img/ExtraSettingsHolidays.png)
 
-**Verwenden der gesetzlichen Feiertage:**  *Durch aktivieren dieser Checkbox und mit der Auswahl der entsprechenden Instanz des Feiertage-Adapters fahren die Rollläden an Feiertagen zu den eingestellten Zeiten vom Wochenende.*
+**Using public holidays:** *By activating this checkbox and selecting the corresponding instance of the holiday adapter, the shutters will move on public holidays at the set times from the weekend.
 
->:point_right: Ggf. können zwei Instanzen des Feiertage-Adapters angelegt werden:  
->  eine zum Anzeigen aller möglichen Feiertage und eine mit arbeitszeitrelevanten Feiertagen, auf die dann shuttercontrol zugreift.
+>:point_right: If necessary, two instances of the public holiday adapter can be created:  
+> one to display all possible public holidays and one with public holidays relevant to working time, which is then accessed by shuttercontrol.
 
-**Objekt-ID für das setzen des Urlaubs:**  *Diese Objekt-ID setzt den internen Zustand "Holiday".*  
-Hier kann z.Bsp. ein Datenpunkt aus dem iCal-Adapter verwenden werden, der im Urlaubsfall den Wert ```true``` liefert und damit die Rollläden zu den Wochenendzeiten fahren lässt.
+**Object ID for setting the holiday: *This object ID sets the internal state "Holiday".  
+Here, for example, a data point from the iCal adapter can be used that returns the value ``true`` in the case of a holiday and thus allows the shutters to move at the weekend times.
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
 
 ---
 
-### Einstellungen Helligkeitssensor
+### Brightness Sensor Settings
 
 ![extraSettingsBrightnesssensor](img/ExtraSettingsBrightnesssensor.png)
 
-Sollen die Rolläden anhand eines Helligkeitssensors autom. gefahren werden, wird dieser hier konfiguriert.
+If the shutters are to be moved automatically using a brightness sensor, this is configured here.
 
-Die Aktivierung erfolgt anschließend für jeden Rollladen individuell unter [Haupteinstellungen Rollladen][] 
-beim Punkt **Art der Steuerung für schließen (bzw. öffnen) des Rollladens**, indem dort der Eintrag "Helligkeitssensor" ausgewählt wird.
+Activation is then carried out individually for each shutter under [Main shutter settings][]. 
+under **Type of control for closing (or opening) the roller shutter** by selecting the entry "Brightness sensor".
 
-**Helligkeitswert für das schließen mit Helligkeitssensor** *Helligkeitswert, ab dem die Rolläden geschlossen werden sollen.*
+**Brightness value for closing with brightness sensor** *Brightness value from which the shutters are to be closed.
 
-**Helligkeitswert für das öffnen mit Helligkeitssensor** *Helligkeitswert, ab dem die Rolläden geöffnet werden sollen*
+**Brightness value for opening with brightness sensor** *Brightness value from which the shutters are to be opened*.
 
-**Objekt-ID des Helligkeitssensors** *Der Verweis auf den Helligkeitssensor, z.B. von einer Wetterstation oder von einem Bewegungsmelder im Außenbereich oder separaten Helligkeitssensor*
+**Object ID of brightness sensor** *The reference to the brightness sensor, e.g. from a weather station or from an outdoor motion sensor or separate brightness sensor.
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
 
 ---
 
-### Schulferien Einstellungen
+### School Holidays Settings
 
 ![extraSettingsSchoolholidays](img/ExtraSettingsSchoolholidays.png)
 
-Hier kann entweder über einen eigenen Datenpunkt mit **Objekt-ID zum Aktivieren/Deaktivieren der Schulferien** oder über setzen des Hakens die Instanz des installierten Schoolfree Adapter die Ferienzeit aktiviert werden.  
-Die Rollläden öffnen dann in der Ferienzeit zu den eingestellten Zeiten für das Fahren am Wochenende.  
-Der Ferienbetrieb kann für jeden Bereich einzeln aktiviert werden.
+Here, the holiday period can be activated either via a separate data point with **Object ID for activating/deactivating school holidays** or by setting the tick the instance of the installed Schoolfree Adapter.  
+The shutters then open during the holiday period at the set times for weekend driving.  
+Holiday mode can be activated individually for each area.
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
 
 ---
 
-### Sonderzeiten
+### Special times
 
 ![extraSettingsSonder](img/ExtraSettingsSonder.png)
 
 
-**bestimmte Rollläden später schließen** *Mit dieser Option können alle Rollläden spät abends nochmals runter gefahren werden.*  
-Das deckt das Szenario ab, wenn zur normalen Zeit für das Herunterfahren das Fenster
-oder die Tür noch offen war, oder wenn nach dem Herunterfahren z.Bsp. die Terrassentür
-nochmal geöffnet wird.  
-Mit setzen des Hakens erscheint die Einstellung **Zeitpunkt, zu dem die dafür konfigurierten Rollläden spät schließen sollen**
+**Close certain shutters later** *This option allows all shutters to be lowered again late in the evening.  
+This covers the scenario when at the normal time for shutting down the window or door was still open.
+window or door was still open at the normal time for closing, or if, for example, the patio door is
+is opened again after shutting down.  
+When the check mark is set, the setting **Time at which the configured roller shutters should close late** appears.
 
-> Diese Funktion muss für jeden Rollladen bei den  [Rollladen-Einstellungen][] mit dem Haken
-bei **Rollladen spät schließen** separat aktiviert bzw. falls nicht gewünscht deaktiviert werden.
+> This function must be activated for each shutter in the [Shutter settings][] with the check mark
+at **Close roller shutter late** for each roller shutter separately or deactivated if not desired.
 
-**Alle Rollläden in der Zwischenpostition vollständig schließen** *Zeit, wann alle Rollläden abends vollständig geschlossen werden (z.Bsp. 22:00Uhr)*
+**Close all shutters completely in the intermediate position** *Time when all shutters are completely closed in the evening (e.g. 10:00 p.m.)*.
 
-**Öffne Rollladen nur wenn letzte Bewegung x Minuten her:** *Rollladen wird nur dann vom Adapter geöffnet, wenn die hier eingestellte Zeit
-abgelaufen ist.*
+**Open roller shutter only if last movement x minutes ago:** *The roller shutter is only opened by the adapter if the time set here has elapsed.
+set here has elapsed.
 
 
-_[Zurück zum Anfang](#top)_
-
+_[Back to top](#top)_
 
 ---
 
-### Extra-Einstellungen
+### Extra settings
 
 ![extraSettingsExtra](img/ExtraSettingsExtra.png)
 
-**Überprüfen des aktuellen Rollladenstatus:**  
-Bei einigen Usern (unter anderen shelly User) tritt das Problem auf, dass sich das
-Level noch einmal etwas verändert. Aus diesem Grund gibt es hier eine Checkbox.
-Bei aktivierter Checkbox, prüft shuttercontrol nach Ablauf der Wartezeit für die 
-Überprüfung des Rollladenstatus das aktuelle Level und speichert es temporär.
+**Checking the current shutter status:**  
+Some users (among others shelly users) have the problem that the
+level changes a little bit. For this reason there is a checkbox here.
+If the checkbox is activated, shuttercontrol will check the current level after the waiting time for the 
+check of the shutter status, shuttercontrol checks the current level and saves it temporarily.
 
-**Blockieren des Manu-Modus für bekannte Rollladenhöhen** *Auf- bzw. Abrunden der aktuellen Rollladenhöhen*  
-Hier kann die Postition der Rolllläden in 5er oder 10er Schritten gerundet werden.
+**Blocking the manu mode for known shutter heights** *Rounding up or down the current shutter heights*.  
+Here the position of the roller shutters can be rounded in steps of 5 or 10.
 
 
-**Objekt ID des Auslösers für den Schlafbereich (Auto):** *Mit diesem Auslöser wird der Automodus des Schlafbereichs aktiviert.*
+**Object ID of the trigger for the sleeping area (Auto):** *This trigger activates the auto mode of the sleeping area.
 
-**Objekt ID des Triggers für den Wohnbereich (Auto):** *Mit diesem Auslöser wird der Automodus des Wohnbereichs aktiviert.*
+**Object ID of the living area trigger (Auto):** *This trigger activates the living area's Auto mode.
 
-**Objekt ID des Triggers für den Kinderbereich (Auto):** *Mit diesem Auslöser wird der Automodus des Kinderbereichs aktiviert.*
+**Object ID of the trigger for the children's area (Auto):** *This trigger activates the children's area's Auto mode.
 
 ---
-### Alarm-Einstellungen
+### Alarm settings
 
 ![extraSettingsAlarm](img/ExtraSettingsAlarm.png)
 
->:point_right: Zu jedem Alarm wird zur Ansteuerung ein logischer Datenpunkt (true/false) benötigt, 
-> der den **Alarm aktiviert** = Status **true** bzw. den **Alarm deaktiviert** = Status **false**.  
->:point_right: Weiter muss zu jedem Alarm festgelegt werden, auf welche Höhe (0-100%) der Rollladen im Alarm-Fall fährt.  
->:point_right: Bei der [Alarm Einstellung][] des jeweiligen Rollladen wird dann definiert, auf welche Alarme der 
-Rollladen reagieren soll.  
+>:point_right: For each alarm, a logical data point (true/false) is required for activation, 
+> which activates the **alarm** = status **true** or deactivates the **alarm** = status **false**.  
+>:point_right: Furthermore, the height (0-100%) to which the roller shutter moves in the event of an alarm must be defined for each alarm.  
+>point_right: In the [Alarm setting][] of the respective shutter, it is then defined to which alarms the shutter should react. 
+shutter should react.  
 
 
-Prioritäten der einzelnen Alarme:  
+Priorities of the individual alarms:  
 
-Prio 1 (höchste Priorität) --> Feuer:  
+Prio 1 (highest priority) --> Fire:  
 
-Wird dieser Alarm ausgelöst, fahren die dafür konfigurierten Rollläden in **jedem Fall** auf die eingestellte Höhe. 
->:exclamation: Die Rollos sind danach blockiert und schliessen **NICHT** mehr automatisch, auch nicht wenn der Feueralarm zurück gesetzt wird (false).
+If this alarm is triggered, the roller shutters configured for it will move to the set height in **any** case. 
+>:exclamation: The shutters are then blocked and will **NOT** close automatically, even if the fire alarm is reset (false).
 
->:point_right:Die Rollos müssen nach der Rücknahme des Feueralarms zwingend mittels Buttons "openAll" / "closeAll" neu initialisiert werden!!  
-Damit wird verhindert, dass im Brandfall aus irgendwelchen Gründen die Rollläden automatisch wieder geschlossen werden.  
-Weiter wird sichergestellt dass Fluchtwege offen bleiben und der Zugriff für die Feuerwehr gewährleistet bleibt.
+>:point_right:After the fire alarm has been reset, the blinds must be reinitialised using the "openAll" / "closeAll" buttons.  
+This prevents the roller shutters from being closed again automatically for any reason in the event of a fire.  
+It also ensures that escape routes remain open and access for the fire brigade is guaranteed.
 			
-Prio 2 - 5 (gleiche Priorität) --> Regen, Wind2, Wind1, Frost:  
+Prio 2 - 5 (same priority) --> Rain, Wind2, Wind1, Frost:  
 
-Bei Aktivierung dieser Alarme fährt Shuttercontrol den dafür konfigurierten Rollladen auf die als letztes aktiv gesetzte Alarm Höhe.  
+When these alarms are activated, Shuttercontrol moves the configured roller shutter to the last active alarm level.  
 
-Beim deaktivieren der einzelnen Alarme wird aber auf folgende Priorität geachtet:  
-			Prio 1 = Feuer  
-			Prio 2 = Regen  
+When deactivating the individual alarms, however, the following priority is observed:  
+			Prio 1 = Fire  
+			Prio 2 = Rain  
 			Prio 3 = Wind 2  
 			Prio 4 = Wind 1  
 			Prio 5 = Frost  
 
-Der Frost Alarm wirkt sich nur dann direkt aus, wenn die aktivierten Rollos bereits geschlossen sind (Gefahr von Festfrieren des Rollos). Wenn der Frostalarm bei noch offenem Rollladen ausgelöst wird, fährt der Rollladen beim Schliessen automatisch nur auf die für Frostalarm eingestelle Höhe. 
+The frost alarm only has a direct effect if the activated roller blinds are already closed (danger of the roller blind freezing). If the frost alarm is triggered when the roller shutter is still open, the roller shutter automatically only moves to the height set for frost alarm when it is closed. 
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
 
 ---
 
-## Rollladeneinstellungen
+## Shutter settings
 
 
 ![main1](img/main1.png)
 
->:point_right: Der Beispiel Aktor *shutter example* wird automatisch angelegt, diesen bitte über den Abfalleimer (5) löschen.
+>:point_right: The example actuator *shutter example* is automatically created, please delete it via the waste bin (5).
 
-Durch Anklicken des (+) (1) nun die eigenen Rollladen Aktoren hinzufügen. Es öffnet sich die ID Auswahl und 
-hier den Datenpunkt LEVEL, der die Position des gewünschten Rollladens wiedergibt, auswählen. 
+Now add your own shutter actuators by clicking on the (+) (1). The ID selection opens and 
+select the data point LEVEL that represents the position of the desired roller shutter. 
 
 ![ID_Selector_DP_Levelg](img/ID_Selector_DP_Level.png)
 
 
-Aufbau der Tabelle:
+Structure of the table:
 
 ![tab](img/main1.png)
 
 
-* **Nr:**  *fortlaufende Nummer der gelisteten Rollläden*
+* **No:** *consecutive number of the listed shutters*.
 
-* **Aktiv:** *Checkbox zur Aktivierung/Deaktivierung der Steuerung des entsprechenden Rollladens*
+* **Active:** *Checkbox for activating/deactivating the control of the corresponding roller shutter*.
 
-* **Name:** *Name des Aktors wird bei der Auswahl der ID automatisch aus den Objekten eingelesen
-und kann danach nach eigenen Wünschen abgeändert werden.*
+* **Name:** *Name of the actuator is automatically read in from the objects when the ID is selected
+and can then be changed according to your own wishes.
 
-* **Objekt-ID Rollladen:** *Eindeutige ID des zu steuernden Datenpunkts in den Objekten*
+* **Object ID shutter:** *Unique ID of the data point to be controlled in the objects*.
 
-* **(+)** *Ändern eine ausgewählten Rollladen Aktors*
+* **(+)** *Change a selected roller shutter actuator* * **Pencil** * *Modify a selected roller shutter actuator
 
-* **Bleistift** *individuelle Konfiguration des jeweiligen Rollladens öffnen*
+* **Pencil** *Open individual configuration of the respective roller shutter*.
 
-* **Doppelblatt:** *Rollladen kopieren* 
+* **Double sheet:** *Copy roller shutter* 
 
-* **Pfeile:** *Festlegung der Reihenfolge in der die Rollläden mit gleichen Einstellungen fahren.*
+* **Arrows:** *Determine the order in which the roller shutters move with the same settings.
 
-* **Mülleimer:** *Löschen des Rollladen Aktors mit allen konfigurierten Daten*  
+* Trashcan:* *Deletes the shutter actuator with all configured data.  
 
 
 
-Nach dem Anlegen der Rollläden wird durch das betätigen des Bleistifts (3) beim entsprechenden Rollladen mit den Reitern
-[HAUPTEINSTELLUNGEN Rollladen][], [SONNENSCHUTZ-EINSTELLUNGEN][] und [EXTRA-EINSTELLUNGEN][]  
-jeder Rollladen einzeln weiter konfiguriert.
+After the roller shutters have been created, pressing the pencil (3) on the corresponding roller shutter with the tabs
+[MAIN SETTINGS for roller shutters][], [SUN PROTECTION SETTINGS][] and [EXTRA SETTINGS][]  
+each shutter is further configured individually.
 
 ---
 
-### Haupteinstellungen Rollladen
+### Main shutter settings
 
 ![mainShutter.png](img/mainShutter.png)
 
-Im oberen Bereich werden die Zeitpunkte für das Öffnen bzw. Schließen des Rollladens
-separat per Pulldown-Menü ausgewählt.
-> :point_right: Diese Zeiten wurden  bereits in  [Zeit-Einstellungen][] konfiguriert.
+In the upper area, the times for opening or closing the shutter are selected
+are selected separately via a pull-down menu.
+> :point_right: These times have already been configured in [Time settings][].
 
-Auswahlmöglichkeiten:
-* **Aus:** *keine Zeitvorgaben verwenden*
+Selection options:
+* **Off:** *Do not use timers.
 
-* **Wohnbereich:** *Der Rollladen fährt zu den Zeiten wie in *Einstellungen für den Wohnbereich* konfiguriert.*
+* **Living area:** *The shutter moves at the times as configured in *Living area settings*.
 
-* **Wohnbereich (Automatik):** *Der Rollladen fährt zu den Zeiten wie in *Einstellungen für den Wohnbereich* konfiguriert
-**und** zusätzlich wird auf den unter Extra-Einstellungen festgelegten Trigger
-```Objekt-ID zum aktivieren/deaktivieren des Auto-Wohnbereichs``` geachtet. Steht
-dieser auf false wird der Rollladen **nicht** automatisch gefahren.*
+* Living area (automatic):** * *The roller shutter moves at the times configured in *Settings for the living area*.
+**and** in addition, the shutter is activated in response to the trigger defined under Extra settings.
+Object ID for activating/deactivating the auto living area''. If
+If this is set to false, the roller shutter will **not** be moved automatically.
 
-* **Schlafbereich:**  *Der Rollladen fährt zu den Zeiten wie in *Einstellungen für den Schlafbereich* konfiguriert.`*
+* The roller shutter is moved at the times configured in *Sleeping area settings*.
 
-* **Schlafbereich (Automatik):** *Der Rollladen fährt zu den Zeiten wie in *Einstellungen für den Schlafbereich* konfiguriert
-**und** zusätzlich wird auf den unter Extra-Einstellungen festgelegten Trigger
-```Objekt-ID zum aktivieren/deaktivieren des Auto-Schlafbereichs``` geachtet.
-Steht dieser auf false wird der Rollladen **nicht** automatisch gefahren.*
+* The roller shutter is moved at the times configured in *Settings for the sleeping area*.
+**and** in addition, the shutter is activated in response to the trigger specified under Extra settings.
+Object ID for activating/deactivating the auto-sleep area''.
+If this is set to false, the roller shutter will **not** be moved automatically.
 
-* **Kinderbereich:** *Der Rollladen fährt zu den Zeiten wie in *Einstellungen für den Kinderbereich* konfiguriert.*
+* Children's area: * *The roller shutter is moved at the times configured in *Children's area settings*.
 
-* **Kinderbereich (Automatik):** *Der Rollladen fährt zu den Zeiten wie in *Einstellungen für den Kinderbereich* konfiguriert
-**und** zusätzlich wird auf den unter Extra-Einstellungen festgelegten Trigger
-```Objekt-ID zum aktivieren/deaktivieren des Auto-Kinderbereichs``` geachtet.
-Steht dieser auf false wird der Rollladen **nicht** automatisch gefahren.*
+* Children's area (automatic):* *The roller shutter moves at the times configured in *Settings for the children's area*.
+**and** in addition, the shutter is activated in response to the trigger defined under Extra settings.
+Object ID for activating/deactivating the auto children's area''.
+If this is set to false, the shutter will **not** be moved automatically.
 
-* **Sonnenuntergang/Sonnenaufgang:** *Der Rollladen fährt bei Sonnenuntergang bzw. bei Sonnenaufgang.*
+* Sunset/Sunrise:** * *The shutter moves at sunset or sunrise.
 
-* **Sonnenhöhe (Elevation):** *Unterschreitet die Elevation den hier eingestellten Wert wird der Rollladen geschlossen.*
+* Sun elevation:If the elevation falls below the value set here, the roller shutter is closed.
 
-* **Golden Hour:** *Der Rollläden fährt zur Golden Hour, die je nach Breitengrad und Jahreszeit ca. 1 Stunde
-vor Sonnenuntergang bzw. nach Sonnenaufgang ist.*
+* Golden Hour:** * *The roller shutter closes at Golden Hour, which, depending on latitude and time of year, is approx. 1 hour before sunset or after sunrise.
+before sunset or after sunrise, depending on latitude and time of year.
 
-* **Helligkeitssensor:** *Der Rollladen fährt auschließlich nach dem Helligkeitssensor, der unter [Einstellungen Helligkeitssensor][] eingestellt wird.*
+* Brightness sensor:** * *The roller shutter only moves according to the brightness sensor, which is set under [Brightness sensor settings][].
 
-* **nur manueller Betrieb:** *Der Rollladen kann nur manuell in die ausgewählte Richtung bewegt werden.
-:point_right: Über die Buttons unter ```shuttercontrol.0.control``` ist keine Bewegung möglich.  
-:point_right: Dies kann z.B. bei Markisen hilfreich sein, welche nicht mit anderen Rollläden
-zusammen geöffnet werden sollen.*
+* Manual operation only:** * *The roller shutter can only be moved manually in the selected direction.
+:point_right: No movement is possible via the buttons under ``shuttercontrol.0.control``.  
+point_right: This can be useful for awnings, for example, which should not be opened together with other roller shutters.
+which should not be opened together with other shutters.
 
-**Wert des Fenster/Tür Sensors im geschlossenen Zustand:** *Hier wird der Wert festgelegt den der Auslöser unter **Objekt-ID des Fenster/Tür Kontaktes**
-(z.B. Fenster- oder Drehgriffkontakt) hat, bei der die Rollladenautomatik unbegrenzt fahren darf.
-:point_right: Es können Werte wie true, false, 0, 1 oder 2 ausgewählt werden.*
+**Value of the window/door sensor in the closed state:** *Here, the value is defined that the trigger under **Object ID of the window/door contact** (e.g. window or door contact) can have.
+(e.g. window or turn handle contact) at which the automatic roller shutter system is allowed to move indefinitely.
+:point_right: Values such as true, false, 0, 1 or 2 can be selected.
 
-> :point_right: Ist der Rollladen nicht in der obersten Position und ändert sich der hier angegebene
-Sensorstatus, fährt der Rollladen auf die **Rollladenhöhe bei öffnen des Fensters oder Tür**.
+> point_right: If the roller shutter is not in the uppermost position and the sensor status specified here changes, the roller shutter moves to the uppermost position.
+sensor status changes, the roller shutter moves to the **roller shutter height when the window or door is opened**.
 
-**Wert des Fenster/Tür Sensors im gekippten Zustand:** *Hier wird der Wert festgelegt den der Auslöser unter **Objekt-ID des Fenster/Tür Kontaktes**
-(z.B. Fenster- oder Drehgriffkontakt) hat, bei der die Rollladenautomatik unbegrenzt fahren darf.  
-:point_right: Es können Werte wie true, false, 0, 1 oder 2 ausgewählt werden.*
+**Value of the window/door sensor in the tilted state:** *This sets the value that the trigger under **Object ID of the window/door contact** (e.g. window or door contact) is set to.
+(e.g. window or turn handle contact) at which the automatic roller shutter system is allowed to move indefinitely.  
+:point_right: Values such as true, false, 0, 1 or 2 can be selected.
 
-> :point_right: Ist der Rollladen nicht in der obersten Position und ändert sich der hier angegebene
-Sensorstatus, fährt der Rollladen auf die **Rollladenhöhe bei öffnen des Fensters oder Tür**.
+> point_right: If the roller shutter is not in the uppermost position and the sensor status specified here changes, the roller shutter moves to the uppermost position.
+sensor status changes, the roller shutter moves to the **roller shutter height when the window or door is opened**.
 
-> :exclamation: Wenn kein Fensterkontakt mit Kippfunktion vorhanden ist, sollte dieser Werte auf "nicht vorhanden" stehen.
+> :exclamation: If no window contact with tilt function is present, this value should be set to "not present".
 
-**Rollladen fahren bei Änderung des Fenster/Tür Zustandes:** *Pulldown zur Auswahl der Funktion, die bei Bewegung des Fenster/Tür Sensors
-durchgeführt werden soll:*
+**Move roller shutter when window/door status changes:** *Pulldown to select the function that is to be carried out when the window/door sensor moves
+should be carried out:*
 
-* **Aus**:  keine Bewegung
-* **Öffnen**:  Beim Öffnen des Fensters/Tür fährt der Rollladen auf und verbleibt dort, beim Schließen fährt der Rollladen nicht
-* **Schließen**:  Nach Schließen des Fensters/Tür fährt der Rollladen auf die Verdunklungsposition, beim Öffnen fährt der Rollladen nicht.
-* **Öffnen und Schließen:**  Der Rollladen fährt beim Öffnen des Fensters/Tür auf und fährt beim Schließen wieder runter
-
-
-**Rollladenhöhe bei öffnen des Fensters oder Tür:** *gewünschte Rollladenposition von 0-100, z.B. bei Fenstern 25% zum Lüften, oder 100% 
-bei Türen um durchgehen zu können.*
-
-**Rollladenhöhe bei gekippten Fenster oder Tür:** *Gewünschte Rollladenposition von 0-100, z.B. bei Fenstern 25% zum Lüften*
-
-**Rollladenautomatik auch bei geöffneten Fenster/Tür benutzen (Aussperrschutz)** *Entspricht zum Zeitpunkt des automatischen Schließens der Fenster/Tür Sensor __nicht__ dem dort eingegebenen Wert (Fenster/Tür geschlossen) wird entsprechend der gewählten Einstellung folgendes ausgeführt:*
-
-* **Aus**: Aussperrschutz ist in beide Richtungen aktiv, die Rollläden bewegen sich bei offenem Fenster nicht.
-* **Öffnen**: Nur Hochfahren erlaubt. Bei Verdunklungs- / Beschattungsende fährt der Rollladen trotz offenem Fenster hoch. Der Rollladen wird bei offenem Fenster nicht automatisch geschlossen.
-* **Schließen**: Nur Schliessen erlaubt. Bei Verdunklungs- / Beschattungsbeginn fährt der Rollladen trotz offenem Fenster herunter. Der Rollladen wird bei offenem Fenster nicht geöffnet.
-* **Öffnen und Schließen**: Der Rollladen darf sich bei offenem Fenster in beide Richtungen bewegen
+**Off**: no movement
+* **Open**:  When opening the window/door, the shutter moves up and remains there, when closing the shutter does not move.
+* **Close**:  After closing the window/door, the roller shutter moves to the blackout position, when opening, the roller shutter does not move.
+**Opening and closing:** The roller shutter moves up when the window/door is opened and moves down again when it is closed.
 
 
+**Roller shutter height when opening the window or door:** *Wanted roller shutter position from 0-100, e.g. for windows 25% for ventilation, or 100% for doors to be able to pass through. 
+for doors to be able to pass through.
 
-**Rollladenhöhe beim Runterfahren:** *Positionswert bei geschlossenen Rollladen*
+**Roller shutter height when window or door is tilted:** *Wanted roller shutter position from 0-100, e.g. for windows 25% for ventilation.
 
-**Rollladenhöhe beim Hochfahren:** *Positionswert bei geöffnetem Rollladen*
+**Use automatic roller shutter even when window/door is open (lock-out protection)** * *If, at the time of automatic closing, the window/door sensor __does not__ correspond to the value entered there (window/door closed), the following will be carried out according to the selected setting:* *.
 
-> :point_right: Entsprechend der verwendeten Aktoren (0-100 oder 0-255) muss die Rollladenhöhe eingegeben werden:
-> 0 = geschlossen und 100 = offen bzw. 0 = offen und 100 = geschlossen
-
-**Objekt-ID des Fenster/Tür Kontaktes:**
-über das (+) den Sensor (State) auswählen der eine Rollladenfahrt verhindern soll (z.B. Türkontakt).  
+* **Off**: Lock-out protection is active in both directions, the shutters do not move when the window is open.
+* **Open**: Only raising is allowed. At the end of darkening / shading, the roller shutter moves up even though the window is open. The roller shutter is not closed automatically when the window is open.
+* **Close**: Only closing is permitted. At the start of darkening / shading, the roller shutter moves down despite the window being open. The roller shutter is not opened when the window is open.
+* **Opening and closing**: The roller shutter may move in both directions when the window is open.
 
 
 
-_[Zurück zum Anfang](#top)_
+**Roller shutter height when moving down:** *Position value when the roller shutter is closed.
+
+**Roller shutter height when raised:** *Position value when roller shutter is open*.
+
+> :point_right: The roller shutter height must be entered according to the actuators used (0-100 or 0-255):
+> 0 = closed and 100 = open or 0 = open and 100 = closed.
+
+**Object ID of the window/door contact:**
+Use the (+) to select the sensor (state) that is to prevent a roller shutter movement (e.g. door contact).  
+
+
+
+_[Back to top](#top)_
 
 
 ---
 
-### Sonnenschutz-Einstellungen
+### Sun protection settings
 ![sunProtect](img/mainSunprotect.png)
 
-**Art der Sonnenschutzsteuerung:**  
-Der Sonnenschutz kann über verschiedene Auslöser für die Beschattung und deren Ende gesteuert werden,  
-dabei sind folgende Kombinationen über Pulldown auswählbar:
+**Type of sun protection control:**
+The sun protection can be controlled using various triggers for the shading and its end,
+The following combinations can be selected via pulldown:
 
-* Aus
-* Innen- & Außentemperatur/Lichtsensor
-* Himmelsrichtung (Sonnenposition)
-* Innen/Außentemperatur/Lichtsensor & Himmelsrichtung
-* Außentemperatur/Lichtsensor & Himmelsrichtung
-* Außentemperatur/Lichtsensor
-* Innentemperatur
+* Out of
+* Indoor & outdoor temperature/light sensor
+* Compass direction (sun position)
+* Indoor/outdoor temperature/light sensor & cardinal direction
+* Outside temperature/light sensor & direction
+* Outdoor temperature/light sensor
+* Indoor temperature
  
-> :point_right: Der Sonnenschutz löst erst aus wenn ALLE gewählten Auslöser der gewählten Kombination  
-aktiv sind (logische UND Verknüpfung) und endet wenn EINER der Auslöser inaktiv wird.
+> :point_right: The sun protection only triggers when ALL triggers of the selected combination are selected
+are active (logical AND connection) and ends when ONE of the triggers becomes inactive.
 
-> :point_right: Bei ALLEN gewählten Auslösern muss auch eine Objekt-ID hinterlegt sein.
+> :point_right: An object ID must also be stored for ALL selected triggers.
 
-> :point_right: Der Lichtsensor ist immer optional und darf leer bleiben. Ist der Lichtsensor konfiguriert, 
-wird er mit den anderen Parametern UND verknüpft.
+> :point_right: The light sensor is always optional and may remain empty. If the light sensor is configured,
+it is linked with the other parameters AND.
 
-**Rollladenhöhe beim Runterfahren:** *Der Wert wie weit der Rollladen bei Beschattung geschlossen werden soll.*
+**Roller shutter height when moving down:** *The value of how far the roller shutter should be closed when shading.*
 
-**Himmelsrichtung (Sonnenposition):** *Ausrichtung des Fensters auf der Windrose (0° = Nord; 180° = Süd)*
+**Direction (sun position):** *Alignment of the window on the compass rose (0° = north; 180° = south)*
 
-**+/- Bereich der Sonnenposition für den aktiven Sonnenschutz:** *Bereich in dem die Sonne (um den Mittelpunkt) störend in das Fenster einstrahlen würde. Außerhalb dieses Bereichs findet keine Beschattung statt.*
+**+/- Sun position range for active sun protection:** *Area in which the sun (around the center point) would interfere with the window. There is no shading outside this area.*
 
-**Sollwert Außentemperatur:** *Bei diesem Wert (oder höher) startet die Beschattung.* 
+**Setpoint outside temperature:** *The shading starts at this value (or higher).*
 
-**Hysterese Außentemperatur (Prozent):** *Hier kann eine Hysterese in Prozent eingestellt werden, damit der Rollladen bei
-Schwankungen nicht ständig hoch und runter fährt.*  
-Die Hysterese ist der Unterschied zwischen dem oberen Temperaturwert, bei dem die Beschattung beginnen soll, und dem unteren Temperaturwert, bei dem die Beschattung wieder endet.
+**Hysteresis outside temperature (percent):** *Here you can set a hysteresis in percent so that the roller shutter at
+Fluctuations do not constantly go up and down.*
+The hysteresis is the difference between the upper temperature value at which shading should begin and the lower temperature value at which shading ends again.
 
-**Objekt-ID für die Außentemperatur:**  
-Der hier über das (+) ausgewählte Sensor muss nicht zwingend die Außentemperatur messen. Er kann
-irgendeinen Wert, der zur Beschattungsauslösung hinzugezogen werden kann, liefern.
-Dies kann auch ein Hitzesensor (Temperaturdifferenzsensor) sein.  
-Wird kein Außensensor als Auslöser gewählt, dieses Feld leer lassen.
+**Outdoor temperature object ID:**
+The sensor selected here via the (+) does not necessarily have to measure the outside temperature. He can
+provide any value that can be used to trigger the shading.
+This can also be a heat sensor (temperature difference sensor).
+If no outdoor sensor is selected as a trigger, leave this field blank.
 
-**Sollwert des Sonnenschutzlichtsensors:** *Schwellwert zum Starten der Beschattung.*  
-Dieser Wert ist abhängig von dem im Feld **Objekt-ID für die Sonnenschutzlichtsensors** ausgewählten Sensor.
+**Setpoint of the sun protection light sensor:** *Threshold value for starting the shading.*
+This value depends on the sensor selected in the **Object ID for the sun protection light sensor** field.
 
-**Hysterese Lichtsensor (Prozent):**  
-Hier kann eine Hysterese nach unten in Prozent eingestellt werden, damit der
-Rollladen bei Schwankungen durch wechselnde Bewölkung nicht ständig hoch und runter fährt.
-Die Hysterese ist der Unterschied zwischen dem eingestellten Sollwert, bei dem die
-Beschattung beginnen soll, und dem unteren Helligkeitswert, bei dem die Beschattung
-wieder endet.
+**Hysteresis light sensor (percent):**
+Here you can set a downward hysteresis in percent so that the
+Roller shutters do not constantly move up and down when there are fluctuations caused by changing clouds.
+The hysteresis is the difference between the set setpoint at which the
+Shading should begin, and the lower brightness value at which shading should begin
+ends again.
 
-> :point_right: Beispiel:  
-Sollwert des Sonnenschutzlichtsensors ist auf 30.000, Hysterese auf 40% eingestellt:  
-Der Sonnenschutz ist aktiv ab 30.000 und bleibt aktiv bis der Wert unter 18.000 fällt.
+> :point_right: Example:
+Setpoint of the sun protection light sensor is set to 30,000, hysteresis to 40%:
+The sun protection is active from 30,000 and remains active until the value falls below 18,000.
 
-**Objekt-Id des Sonnenschutzlichtsensors:** *Analog zum Außentemperatursensor*  
-Wenn nicht als Auslöser gewählt leer lassen
+**Object ID of the sun protection light sensor:** *Analogue to the outside temperature sensor*
+If not selected as trigger, leave blank
 
-**Sollwert Innentemperatur:**  
-Hier kann eine Temperatur eines zu dem Rollladen zugeordneten Innentemperatursensors
-eingegeben werden unter der keine Beschattung stattfinden soll, um z.B. die Wärme-
-einstrahlung im Winter zur Heizungsunterstützung zu nutzen.
+**Setpoint indoor temperature:**
+Here you can enter a temperature of an internal temperature sensor assigned to the roller shutter
+must be entered under which no shading should take place, for example in order to reduce the heat
+to use radiation in winter to support heating.
 
-**Hysterese Innentemperatur (Prozent):** *Hier kann eine Hysterese in Prozent eingestellt werden, damit der Rollladen bei
-Innentemperaturschwankungen nicht ständig hoch und runter fährt.*  
-Die Hysterese ist der Unterschied zwischen dem oberen Temperaturwert, bei dem die Beschattung beginnen soll, und dem unteren Temperaturwert, bei dem die Beschattung wieder endet.
+**Hysteresis internal temperature (percent):** *Here you can set a hysteresis in percent so that the roller shutter at
+Internal temperature fluctuations do not constantly go up and down.*
+The hysteresis is the difference between the upper temperature value at which shading should begin and the lower temperature value at which shading ends again.
 
-**Objekt-ID des Innentemperatursensors:**  
-über das (+) den Temperatursensor auswählen.  
-Ist kein Innensensor als Auslöser gewählt, dieses Feld leer lassen.
+**Indoor temperature sensor object ID:**
+Use the (+) to select the temperature sensor.
+If no indoor sensor is selected as a trigger, leave this field blank.
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
 
 ---
 
-### Extra-Einstellungen Rollladen
+### Extra settings roller shutter
 
 ![mainExtra](img/mainExtra.png)
 
-### Rollladen-Einstellungen
+### Roller shutter settings
 
 ![mainExtraShutterSettings](img/mainExtraShutterSettings.png)
 
-**Rollladen spät schliessen**  
-Mit dieser Option wird der Rollladen zu einer definierten Zeit (einstellbar in den 
-[Sonderzeiten][]) zusätzlich heruntergefahren.
-> :exclamation: Der Aussperrschutz wird hierbei nicht berücksichtigt und der Rollladen trotz offenem Fenster runter gefahren! (Aussperr Gefahr!!) :exclamation:
+**Close roller shutters late**
+With this option the roller shutter is activated at a defined time (adjustable in the
+[Special times][]) is also shut down.
+> :exclamation: The lock-out protection is not taken into account here and the roller shutter is lowered despite the window being open! (Danger of being locked out!!) :exclamation:
 
-**Rollladen im Sommer nicht schliessen**  
-Manche Rollläden sollen im Sommer nicht geschlossen werden. Der Zeitraum Sommer wird 
-in den [Sommer-Einstellungen][] festgelegt.
+**Do not close roller shutters in summer**
+Some roller shutters should not be closed in summer. The period will be summer
+in the [Summer Settings][].
 
-**Fahren, nachdem Fenster geschlossen wurde**  
-Der Rollladen wird nach dem Schliessen des Fensters/Türe auf die zuletzt angeforderte 
-Position gefahren. 
+**Driving after closing window**
+The roller shutter will be set to the last requested setting after the window/door is closed
+Position driven.
 
-> :point_right: Dies funktioniert nur, wenn der Aussperrschutz nicht auf "Aus" steht! 
+> :point_right: This only works if the lockout protection is not set to "Off"!
 
 
-### Weihnachtseinstellungen
+### Christmas Settings
 
 ![mainExtraChristmas](img/mainExtraChristmas.png)
 
-Wenn zur Weihnachtszeit der Rollladen nur teilweise geschlossen werden soll, weil 
-ein Schwibbögen o.ä. sichtbar bleiben soll, kann diese Option verwendet werden. Der 
-Rollladen wird dann zur normalen Schliesszeit nicht vollständig, sondern nur 
-auf einen einzustellenden Pegel gefahren. 
-> :point_right: **Der Rollladenpegel zur Weihnachtszeit** ist nur dann sichtbar und einstellbar, 
-wenn der Haken für **Der Rollladenpegel zur Weihnachtszeit wird verwendet** gesetzt ist. 
+If the roller shutter should only be partially closed at Christmas time, because
+If a candle arch or similar should remain visible, this option can be used. The
+The roller shutter will then not be completely closed at the normal closing time, but will only be closed
+driven to a level that can be set.
+> :point_right: **The roller shutter level at Christmas time** is only visible and adjustable if
+if the check mark for **The roller shutter level at Christmas time is used** is set.
 
-Der Zeitraum wann diese Funktion aktiviert sein soll, wird unter [Weihnachtseinstellungen][] 
-eingestellt. 
-> :point_right: Sollen später am Abend der Rollladen komplett geschlossen werden, kann die Option 
-> **Rollladen spät schliessen** oder **In Zwischenposition fahren und später komplett schliessen** 
-> verwendet werden.  
-> :point_right: Diese beiden Optionen sind auch unabhängig von den Weihnachtseinstellungen verwendbar.
+The period when this function should be activated is set under [Christmas Settings][]
+set.
+> :point_right: If the roller shutters are to be completely closed later in the evening, this option can be used
+> **Close roller shutter late** or **Move to intermediate position and close completely later**
+> can be used.
+> :point_right: These two options can also be used independently of the Christmas settings.
 
-### Sonnenschutz-Einstellungen
+
+### Sun protection settings
 
 ![mainExtraSun](img/mainExtraSun.png)
 
-**Halte Rollladen in Sonnenschutz**  
-Wird dies Option eingeschaltet, verbleibt der Rollladen im Sonnenschutz, auch wenn 
-keine Sonnenschutz- Anforderung mehr besteht und verbleibt so lange im Sonnenschutz,
-bis das "Schliessen" Signal am Abend kommt. 
-Damit wird verhindert, dass der Rollladen mehrfach pro Tag hoch und runter fährt. 
-Sehr praktisch im Jalousie-Betrieb, wenn die Höhe unten gehalten wird (Option angehakt),
-und lediglich die Lamellen auf und zu fahren.
+**Keep roller shutters in sun protection**
+If this option is switched on, the roller shutter remains in the sun protection, even if
+There is no longer any sun protection requirement and remains in the sun protection as long as
+until the “close” signal comes in the evening.
+This prevents the roller shutter from going up and down several times a day.
+Very practical in blind operation when the height is kept down (option checked),
+and just open and close the slats.
 
-**Wärmeschutz**  
-Diese Option ermöglicht das vollständige Schließen des Rollladen bei Hitze.
-Nach Aktivierung dieser Option erscheint das Feld zur Temperatureingabe in °C.
+**Heat protection**
+This option allows the roller shutter to be completely closed in hot weather.
+After activating this option, the field for entering the temperature in °C appears.
 
-> :point_right: Wird ein Rollladen manuell verstellt und entspricht die Position nicht der
-automatisch angefahrenen, setzt die Automatik aus!  
+> :point_right: If a roller shutter is adjusted manually and the position does not correspond to that
+automatically, the automatic system stops!
 
-> :point_right: Wird der Rollladen manuell in die konfigurierte Höhe für öffnen, schließen oder Sonnenschutz gefahren, bleibt die Automatik allerdings bestehen.
+> :point_right: If the roller shutter is manually moved to the configured height for opening, closing or sun protection, the automatic function remains.
 
-### Extra-Einstellungen
+
+### Extra settings
 ![mainExtraExtra](img/mainExtraExtra.png)
 
-**Rollladen Verzögerung bei Fenster öffnen (s)** *Parameter um das Öffnen des Rollladens zu verzögern, nachdem das Fenster/Türe geöffnet wurde (in Sekunden)*
+**Roller shutter delay when opening window (s)** *Parameter to delay opening of the roller shutter after the window/door has been opened (in seconds)*
 
-**Rollladen Verzögerung bei Fenster schliessen (s)** *Parameter um das Schliessen des Rollladens zu verzögern, nachdem das Fenster/Türe geschlossen wurde (in Sekunden)*
+**Roller shutter delay when closing window (s)** *Parameter to delay the closing of the roller shutter after the window/door has been closed (in seconds)*
 
-**In Zwischenposition fahren und später komplett schliessen** *Bei Aktivierung wird **Rollladenhöhe in der Zwischenposition** sichtbar. Der Rollladen fährt dann beim Schließen in die eingestellte Zwischenposition und schließt später komplett*
+**Move to intermediate position and later close completely** *When activated, **roller shutter height in the intermediate position** becomes visible. The roller shutter then moves to the set intermediate position when closing and later closes completely*
 
-### Alarm Einstellung
+### Alarm setting
 ![mainExtraAlarm](img/mainExtraAlarm.png)
 
-Hier werden die über [Alarm-Einstellungen][] vordefinierten Alarme für den aktuellen Rollladen aktiviert oder deaktiviert. 
+Here the alarms predefined for the current roller shutter via [Alarm Settings][] are activated or deactivated.
 
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
 
 ---
 
-# Datenpunkte
-Shuttercontrol legt verschiedene Datenpunkte unter folgenden Ordnern an:
+# Data points
+Shuttercontrol creates various data points under the following folders:
+
 * shuttercontrol.x.control
 * shuttercontrol.x.info
 * shuttercontrol.x.shutters
 
-> :point_right: x steht für die jeweilig installierte Instanz
+> :point_right: x stands for the respective installed instance
 
 ---
+
+
 ## shuttercontrol0control
 
 ![datapointscontrol](img/datapointscontrol.png)
 
-Datenpunkte zur Steuerung verschiedener Funktionen wie:
-* Holiday  
-*Bei ```true```fahren die Rollläden zu den eingestellten Zeiten Wochenende und bei
-```false``` zu den Zeiten unter der Woche.*
-> :point_right: Kann von eigenen Skripten, die den Urlaub, freie Tage o.ä. berechnen oder darstellen, 
-auf true gesetzt werden um die Wochenend-Einstellungen zu aktivieren.
+Data points to control various functions such as:
+*Holiday
+*If ```true```, the roller shutters move at the set times on weekends and at
+```false``` during weekday hours.*
+> :point_right: Can use your own scripts that calculate or display vacation, days off, etc.
+set to true to enable weekend settings.
 
-* autoAll  
-*Button um **alle** Rollläden in den Auto Mode zu setzen*
+* autoAll
+*Button to set **all** shutters to auto mode*
 
-* autoChildren  
-*Bei Steuerung der Rollläden mit **Kinderbereich (Automatik)** wird hier die Automatik 
-mit ```true``` ein- und mit ```false```ausgeschaltet.*
+* autoChildren
+*If the roller shutters are controlled with **children's area (automatic)**, the automatic function is activated here
+switched on with ```true``` and switched off with ```false```.*
 
-* autoLiving  
-*Bei Steuerung der Rollläden mit **Wohnbereich (Automatik)** wird hier die Automatik 
-mit ```true``` ein- und mit ```false```ausgeschaltet.*
+* auto living
+*If the roller shutters are controlled with **Living area (automatic)**, the automatic mode is used here
+switched on with ```true``` and switched off with ```false```.*
 
-* autoSleep  
-*Bei Steuerung der Rollläden mit **Schlafbereich (Automatik)** wird hier die Automatik 
-mit ```true``` ein- und mit ```false```ausgeschaltet.*
+* auto sleep
+*If the roller shutters are controlled with **sleeping area (automatic)**, the automatic mode is used here
+switched on with ```true``` and switched off with ```false```.*
 
-* closeAll  
-*Button um **alle** Rollläden in **allen Bereichen** zu schließen*
+* closeAll
+*Button to close **all** roller shutters in **all areas***
 
-* closeChildren  
-*Button um **alle** Rollläden im Kinderbereich zu schließen*
+* closeChildren
+*Button to close **all** roller shutters in the children's area*
 
-* closeLiving  
-*Button um **alle** Rollläden im Wohnbereich zu schließen*
+* closeLiving
+*Button to close **all** roller shutters in the living area*
 
-* closeSleep  
-*Button um **alle** Rollläden im Schlafbereich zu schließen*
+* closeSleep
+*Button to close **all** shutters in the sleeping area*
 
-* openAll  
-*Button um **alle** Rollläden in **allen Bereichen** zu öffnen*
+* openAll
+*Button to open **all** roller shutters in **all areas***
 
-* openChildren  
-*Button um **alle** Rollläden im Kinderbereich zu öffnen*
+* openChildren
+*Button to open **all** roller shutters in the children's area*
 
-* openLiving  
-Button um **alle** Rollläden im Wohnbereich zu öffnen
+* openLiving
+Button to open **all** roller shutters in the living area
 
-* openSleep  
-*Button um **alle** Rollläden  im Schlafbereich zu öffnen*
+* openSleep
+*Button to open **all** shutters in the sleeping area*
 
-* schoolfree  
-*Button um die Ferienzeit manuell zu aktivieren und die Rollläden zur eingestellten Zeit am Wochenende öffnen zu lassen*
+* school free
+*Button to manually activate the holiday season and have the roller shutters open at the set time on the weekend*
 
-* sunProtect  
-*Button um die Rollläden in die Sonnenschutzpostion zu fahren*
+* sunProtect
+*Button to move the roller shutters into the sun protection position*
 
-* sunProtectChildren  
-*Button um die Rollläden im Kinderbereich in die Sonnenschutzposition zu fahren*
+* sunProtectChildren
+*Button to move the roller shutters in the children's area to the sun protection position*
 
-* sunProtectLiving  
-*Button um die Rollläden im Wohnbereich in die Sonnenschutzposition zu fahren*
+* sunProtectLiving
+*Button to move the roller shutters in the living area to the sun protection position*
 
-* sunProtectSleep  
-*Button um die Rollläden im Schlafbereich in die Sonnenschutzposition zu fahren*
+* sunProtectSleep
+*Button to move the roller shutters in the sleeping area to the sun protection position*
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
 
 ---
 
 
 ## shuttercontrol0info
-Datenpunkte zur Anzeige berechneter Werte und zur Überprüfung von konfigurierten
-Zeiten:
+Data points for displaying calculated values and checking configured ones
+Times:
 
 ![datapointsinfo](img/datapointsinfo.png)
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
 
 ---
@@ -751,24 +754,24 @@ _[Zurück zum Anfang](#top)_
 ## shuttercontrol0shutters
 ![datapointsshutters](img/datapointsshutters.png)
 
-* autoDown  
-*Für jeden Rollladen kann hier das automatische Schließen mit ```false```deaktiviert 
-bzw. mit ```true```aktiviert werden.*
+* autoDown
+*For each roller shutter, automatic closing can be deactivated here with ```false```
+or activated with ```true```.*
 
-* autoLevel  
-*Zeigt für jeden Rollladen die aktuelle Position an (Rollladen ist hierrüber nicht steuerbar).*
+* autoLevel
+*Shows the current position for each roller shutter (roller shutter cannot be controlled via this).*
 
-* autoState  
-*Zeigt für jeden Rollladen den aktuellen Status (up, down, Manu_Mode, sunProtect) (Rollladen ist hierrüber nicht steuerbar).*
+* autoState
+*Shows the current status (up, down, Manu_Mode, sunProtect) for each roller shutter (roller shutter cannot be controlled via this).*
 
-* autoSun  
-*Für jeden Rollladen kann hier die Sonnenschutzfunktion mit ```false```deaktiviert 
-bzw. mit ```true```aktiviert werden.*
+* autoSun
+*The sun protection function can be deactivated for each roller shutter with ```false```
+or activated with ```true```.*
 
-* autoUp  
-*Für jeden Rollladen kann hier das automatische Öffnen mit ```false```deaktiviert 
-bzw. mit ```true```aktiviert werden.*
+* autoUp
+*For each roller shutter, automatic opening can be deactivated here with ```false```
+or activated with ```true```.*
 
 
-_[Zurück zum Anfang](#top)_
+_[Back to top](#top)_
 
