@@ -1,5 +1,4 @@
 ![Logo](img/shuttercontrol.png)
-# Shuttercontrol - Adapter zur automatischen Rollladensteuerung
 
 ![Number of Installations](http://iobroker.live/badges/shuttercontrol-installed.svg) 
 ![Number of Installations](http://iobroker.live/badges/shuttercontrol-stable.svg)
