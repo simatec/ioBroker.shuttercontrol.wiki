@@ -1,4 +1,4 @@
-![Logo](img/en/shuttercontrol.png)
+![Logo](img/shuttercontrol.png)
 
 # Documentation and instructions for Shuttercontrol
 
@@ -79,7 +79,7 @@ i.e. before shutters are added via the pencil in the MAIN SETTINGS.
 ### MAIN SETTINGS
 
 
-![main](img/en/main.png)
+![main](img/main.png)
 ---
 >:point_right: The documentation on github can be accessed via the question mark at the top right (7).
 
@@ -103,7 +103,7 @@ the [Shutter settings](#shutter-settings) for each shutter.
 and **Sundays** always at the set time of the **working week** :heavy_exclamation_mark:
 
 
-![timeSettings](img/en/timeSettings.png)
+![timeSettings](img/timeSettings.png)
 
 #### Settings for the living area, sleeping area and children's area
 The individual settings are opened via dropdown. The description is given as an example for the living area and applies analogously to all areas.
@@ -153,11 +153,11 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 
 ### EXTRA SETTINGS
 
-![ConfigExtra](img/en/KonfigExtra.png)
+![ConfigExtra](img/KonfigExtra.png)
 
 #### Astro settings
 
-![extraSettingsAstro](img/en/ExtraSettingsAstro.png)
+![extraSettingsAstro](img/ExtraSettingsAstro.png)
 
 **Latitude and longitude:** *Shuttercontrol takes the latitude and longitude from the ioBroker system settings.  
 Shuttercontrol uses these values to calculate the position of the sun.
@@ -181,7 +181,7 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 
 #### Summer settings
 
-![extraSettingsSummer](img/en/ExtraSettingsSummer.png)
+![extraSettingsSummer](img/ExtraSettingsSummer.png)
 
 **Start of summer** and **End of summer:** *Here the start or end of summer can be set according to your own wishes.
 
@@ -195,7 +195,7 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 
 #### Christmas settings
 
-![extraSettingsChristmas](img/en/ExtraSettingsChristmas.png)
+![extraSettingsChristmas](img/ExtraSettingsChristmas.png)
 
 **Start of the Christmas period** and **End of the Christmas period:** *Here, the start or end of the Christmas period can be set according to your own wishes.
 
@@ -211,7 +211,7 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 
 #### Holiday and public holiday settings
 
-![extraSettingsHolidays](img/en/ExtraSettingsHolidays.png)
+![extraSettingsHolidays](img/ExtraSettingsHolidays.png)
 
 **Using public holidays:** *By activating this checkbox and selecting the corresponding instance of the holiday adapter, the shutters will move on public holidays at the set times from the weekend.
 
@@ -229,7 +229,7 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 
 #### Brightness Sensor Settings
 
-![extraSettingsBrightnesssensor](img/en/ExtraSettingsBrightnesssensor.png)
+![extraSettingsBrightnesssensor](img/ExtraSettingsBrightnesssensor.png)
 
 If the shutters are to be moved automatically using a brightness sensor, this is configured here.
 
@@ -250,7 +250,7 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 
 #### School Holidays Settings
 
-![extraSettingsSchoolholidays](img/en/ExtraSettingsSchoolholidays.png)
+![extraSettingsSchoolholidays](img/ExtraSettingsSchoolholidays.png)
 
 Here, the holiday period can be activated either via a separate data point with **Object ID for activating/deactivating school holidays** or by setting the tick the instance of the installed Schoolfree Adapter.  
 The shutters then open during the holiday period at the set times for weekend driving.  
@@ -264,7 +264,7 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 
 #### Special times
 
-![extraSettingsSonder](img/en/ExtraSettingsSonder.png)
+![extraSettingsSonder](img/ExtraSettingsSonder.png)
 
 
 **Close certain shutters later** *This option allows all shutters to be lowered again late in the evening.  
@@ -288,7 +288,7 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 
 #### Extra settings
 
-![extraSettingsExtra](img/en/ExtraSettingsExtra.png)
+![extraSettingsExtra](img/ExtraSettingsExtra.png)
 
 **Checking the current shutter status:**  
 Some users (among others shelly users) have the problem that the
@@ -309,7 +309,7 @@ Here the position of the roller shutters can be rounded in steps of 5 or 10.
 ---
 #### Alarm settings
 
-![extraSettingsAlarm](img/en/ExtraSettingsAlarm.png)
+![extraSettingsAlarm](img/ExtraSettingsAlarm.png)
 
 >:point_right: For each alarm, a logical data point (true/false) is required for activation, 
 > which activates the **alarm** = status **true** or deactivates the **alarm** = status **false**.  
@@ -351,19 +351,19 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 ### Shutter settings
 
 
-![main1](img/en/main1.png)
+![main1](img/main1.png)
 
 >:point_right: The example actuator *shutter example* is automatically created, please delete it via the waste bin (5).
 
 Now add your own shutter actuators by clicking on the (+) (1). The ID selection opens and 
 select the data point LEVEL that represents the position of the desired roller shutter. 
 
-![ID_Selector_DP_Levelg](img/en/ID_Selector_DP_Level.png)
+![ID_Selector_DP_Levelg](img/ID_Selector_DP_Level.png)
 
 
 Structure of the table:
 
-![tab](img/en/main1.png)
+![tab](img/main1.png)
 
 
 * **No:** *consecutive number of the listed shutters*.
@@ -395,7 +395,7 @@ each shutter is further configured individually.
 
 #### Main shutter settings
 
-![mainShutter.png](img/en/mainShutter.png)
+![mainShutter.png](img/mainShutter.png)
 
 In the upper area, the times for opening or closing the shutter are selected
 are selected separately via a pull-down menu.
@@ -496,7 +496,7 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 ---
 
 #### Sun protection settings
-![sunProtect](img/en/mainSunprotect.png)
+![sunProtect](img/mainSunprotect.png)
 
 **Type of sun protection control:**
 The sun protection can be controlled using various triggers for the shading and its end,
@@ -574,11 +574,11 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 
 #### Extra settings roller shutter
 
-![mainExtra](img/en/mainExtra.png)
+![mainExtra](img/mainExtra.png)
 
 #### Roller shutter settings
 
-![mainExtraShutterSettings](img/en/mainExtraShutterSettings.png)
+![mainExtraShutterSettings](img/mainExtraShutterSettings.png)
 
 **Close roller shutters late**
 With this option the roller shutter is activated at a defined time (adjustable in the
@@ -598,7 +598,7 @@ Position driven.
 
 #### Christmas Settings
 
-![mainExtraChristmas](img/en/mainExtraChristmas.png)
+![mainExtraChristmas](img/mainExtraChristmas.png)
 
 If the roller shutter should only be partially closed at Christmas time, because
 If a candle arch or similar should remain visible, this option can be used. The
@@ -617,7 +617,7 @@ set.
 
 #### Sun protection settings
 
-![mainExtraSun](img/en/mainExtraSun.png)
+![mainExtraSun](img/mainExtraSun.png)
 
 **Keep roller shutters in sun protection**
 If this option is switched on, the roller shutter remains in the sun protection, even if
@@ -642,7 +642,7 @@ automatically, the automatic system stops!
 
 
 #### Extra settings
-![mainExtraExtra](img/en/mainExtraExtra.png)
+![mainExtraExtra](img/mainExtraExtra.png)
 
 **Roller shutter delay when opening window (s)** *Parameter to delay opening of the roller shutter after the window/door has been opened (in seconds)*
 
@@ -651,7 +651,7 @@ automatically, the automatic system stops!
 **Move to intermediate position and later close completely** *When activated, **roller shutter height in the intermediate position** becomes visible. The roller shutter then moves to the set intermediate position when closing and later closes completely*
 
 #### Alarm setting
-![mainExtraAlarm](img/en/mainExtraAlarm.png)
+![mainExtraAlarm](img/mainExtraAlarm.png)
 
 Here the alarms predefined for the current roller shutter via [Alarm Settings](#alarm-setting) are activated or deactivated.
 
@@ -676,7 +676,7 @@ Shuttercontrol creates various data points under the following folders:
 
 ### shuttercontrol0control
 
-![datapointscontrol](img/en/datapointscontrol.png)
+![datapointscontrol](img/datapointscontrol.png)
 
 Data points to control various functions such as:
 *Holiday
@@ -750,7 +750,7 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 Data points for displaying calculated values and checking configured ones
 Times:
 
-![datapointsinfo](img/en/datapointsinfo.png)
+![datapointsinfo](img/datapointsinfo.png)
 
 
 _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
@@ -760,7 +760,7 @@ _[Back to top](#documentation-and-instructions-for-shuttercontrol)_
 
 
 ### shuttercontrol0shutters
-![datapointsshutters](img/en/datapointsshutters.png)
+![datapointsshutters](img/datapointsshutters.png)
 
 * autoDown
 *For each roller shutter, automatic closing can be deactivated here with ```false```

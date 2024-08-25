@@ -1,4 +1,5 @@
-![Logo](img/de/shuttercontrol.png)
+![Logo](img/shuttercontrol.png)
+
 
 # Dokumentation und Anleitung für Shuttercontrol
 
@@ -79,7 +80,7 @@ also bevor Rollläden über den Bleistift in den HAUPTEINSTELLUNGEN hinzugefügt
 ### HAUPTEINSTELLUNGEN
 
 
-![main](img/de/main.png)
+![main](img/main.png)
 ---
 >:point_right: Über das Fragezeichen oben rechts (7), kann die Dokumentation auf github erreicht werden.
 
@@ -103,7 +104,7 @@ den [Rollladeneinstellungen](#rollladeneinstellungen) für jeden Rollladen verwe
 und **Sonntags** immer zur eingestellten Zeit der **Arbeitswoche** :heavy_exclamation_mark:
 
 
-![timeSettings](img/de/timeSettings.png)
+![timeSettings](img/timeSettings.png)
 
 #### Einstellungen für den Wohnbereich, Schlafbereich und Kinderbereich
 Über Dropdown werden die einzelnen Einstellungen geöffnet. Die Beschreibung ist exemplarisch für den Wohnbereich beschrieben und gilt analog
@@ -153,11 +154,11 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 
 ### EXTRA-EINSTELLUNGEN
 
-![KonfigExtra](img/de/KonfigExtra.png)
+![KonfigExtra](img/KonfigExtra.png)
 
 #### Astro-Einstellungen
 
-![extraSettingsAstro](img/de/ExtraSettingsAstro.png)
+![extraSettingsAstro](img/ExtraSettingsAstro.png)
 
 **Breiten- und Längengrad:** *Breiten- und Längengrad übernimmt Shuttercontrol aus den ioBroker Systemeinstellungen.  
 Shuttercontrol berechnet anhand dieser Werte den Sonnenstand.*
@@ -182,7 +183,7 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 
 #### Sommer-Einstellungen
 
-![extraSettingsSummer](img/de/ExtraSettingsSummer.png)
+![extraSettingsSummer](img/ExtraSettingsSummer.png)
 
 **Beginn des Sommers** und **Ende des Sommers:** *Hier kann der Beginn bzw. Ende des Sommers nach eigenen Wünschen festgelegt werden.*
 
@@ -196,7 +197,7 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 
 #### Weihnachtseinstellungen
 
-![extraSettingsChristmas](img/de/ExtraSettingsChristmas.png)
+![extraSettingsChristmas](img/ExtraSettingsChristmas.png)
 
 **Beginn der Weihnachtszeit** und **Ende der Weihnachtszeit:** *Hier kann der Beginn bzw. Ende der Weihnachtszeit nach eigenen Wünschen festgelegt werden.*
 
@@ -212,7 +213,7 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 
 #### Urlaubs- und Feiertagseinstellungen
 
-![extraSettingsHolidays](img/de/ExtraSettingsHolidays.png)
+![extraSettingsHolidays](img/ExtraSettingsHolidays.png)
 
 **Verwenden der gesetzlichen Feiertage:**  *Durch aktivieren dieser Checkbox und mit der Auswahl der entsprechenden Instanz des Feiertage-Adapters fahren die Rollläden an Feiertagen zu den eingestellten Zeiten vom Wochenende.*
 
@@ -230,7 +231,7 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 
 #### Einstellungen Helligkeitssensor
 
-![extraSettingsBrightnesssensor](img/de/ExtraSettingsBrightnesssensor.png)
+![extraSettingsBrightnesssensor](img/ExtraSettingsBrightnesssensor.png)
 
 Sollen die Rolläden anhand eines Helligkeitssensors autom. gefahren werden, wird dieser hier konfiguriert.
 
@@ -251,7 +252,7 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 
 #### Schulferien Einstellungen
 
-![extraSettingsSchoolholidays](img/de/ExtraSettingsSchoolholidays.png)
+![extraSettingsSchoolholidays](img/ExtraSettingsSchoolholidays.png)
 
 Hier kann entweder über einen eigenen Datenpunkt mit **Objekt-ID zum Aktivieren/Deaktivieren der Schulferien** oder über setzen des Hakens die Instanz des installierten Schoolfree Adapter die Ferienzeit aktiviert werden.  
 Die Rollläden öffnen dann in der Ferienzeit zu den eingestellten Zeiten für das Fahren am Wochenende.  
@@ -265,7 +266,7 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 
 #### Sonderzeiten
 
-![extraSettingsSonder](img/de/ExtraSettingsSonder.png)
+![extraSettingsSonder](img/ExtraSettingsSonder.png)
 
 
 **bestimmte Rollläden später schließen** *Mit dieser Option können alle Rollläden spät abends nochmals runter gefahren werden.*  
@@ -290,7 +291,7 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 
 #### Extra-Einstellungen
 
-![extraSettingsExtra](img/de/ExtraSettingsExtra.png)
+![extraSettingsExtra](img/ExtraSettingsExtra.png)
 
 **Überprüfen des aktuellen Rollladenstatus:**  
 Bei einigen Usern (unter anderen shelly User) tritt das Problem auf, dass sich das
@@ -311,7 +312,7 @@ Hier kann die Postition der Rolllläden in 5er oder 10er Schritten gerundet werd
 ---
 #### Alarm-Einstellungen
 
-![extraSettingsAlarm](img/de/ExtraSettingsAlarm.png)
+![extraSettingsAlarm](img/ExtraSettingsAlarm.png)
 
 >:point_right: Zu jedem Alarm wird zur Ansteuerung ein logischer Datenpunkt (true/false) benötigt, 
 > der den **Alarm aktiviert** = Status **true** bzw. den **Alarm deaktiviert** = Status **false**.  
@@ -353,19 +354,19 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 ### Rollladeneinstellungen
 
 
-![main1](img/de/main1.png)
+![main1](img/main1.png)
 
 >:point_right: Der Beispiel Aktor *shutter example* wird automatisch angelegt, diesen bitte über den Abfalleimer (5) löschen.
 
 Durch Anklicken des (+) (1) nun die eigenen Rollladen Aktoren hinzufügen. Es öffnet sich die ID Auswahl und 
 hier den Datenpunkt LEVEL, der die Position des gewünschten Rollladens wiedergibt, auswählen. 
 
-![ID_Selector_DP_Levelg](img/de/ID_Selector_DP_Level.png)
+![ID_Selector_DP_Levelg](img/ID_Selector_DP_Level.png)
 
 
 Aufbau der Tabelle:
 
-![tab](img/de/main1.png)
+![tab](img/main1.png)
 
 
 * **Nr:**  *fortlaufende Nummer der gelisteten Rollläden*
@@ -397,7 +398,7 @@ jeder Rollladen einzeln weiter konfiguriert.
 
 #### Haupteinstellungen Rollladen
 
-![mainShutter.png](img/de/mainShutter.png)
+![mainShutter.png](img/mainShutter.png)
 
 Im oberen Bereich werden die Zeitpunkte für das Öffnen bzw. Schließen des Rollladens
 separat per Pulldown-Menü ausgewählt.
@@ -498,7 +499,7 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 ---
 
 #### Sonnenschutz-Einstellungen
-![sunProtect](img/de/mainSunprotect.png)
+![sunProtect](img/mainSunprotect.png)
 
 **Art der Sonnenschutzsteuerung:**  
 Der Sonnenschutz kann über verschiedene Auslöser für die Beschattung und deren Ende gesteuert werden,  
@@ -576,11 +577,11 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 
 #### Extra-Einstellungen Rollladen
 
-![mainExtra](img/de/mainExtra.png)
+![mainExtra](img/mainExtra.png)
 
 #### Rollladen-Einstellungen
 
-![mainExtraShutterSettings](img/de/mainExtraShutterSettings.png)
+![mainExtraShutterSettings](img/mainExtraShutterSettings.png)
 
 **Rollladen spät schliessen**  
 Mit dieser Option wird der Rollladen zu einer definierten Zeit (einstellbar in den 
@@ -600,7 +601,7 @@ Position gefahren.
 
 #### Weihnachtseinstellungen
 
-![mainExtraChristmas](img/de/mainExtraChristmas.png)
+![mainExtraChristmas](img/mainExtraChristmas.png)
 
 Wenn zur Weihnachtszeit der Rollladen nur teilweise geschlossen werden soll, weil 
 ein Schwibbögen o.ä. sichtbar bleiben soll, kann diese Option verwendet werden. Der 
@@ -618,7 +619,7 @@ eingestellt.
 
 #### Sonnenschutz-Einstellungen
 
-![mainExtraSun](img/de/mainExtraSun.png)
+![mainExtraSun](img/mainExtraSun.png)
 
 **Halte Rollladen in Sonnenschutz**  
 Wird dies Option eingeschaltet, verbleibt der Rollladen im Sonnenschutz, auch wenn 
@@ -642,7 +643,7 @@ automatisch angefahrenen, setzt die Automatik aus!
 > :point_right: Wird der Rollladen manuell in die konfigurierte Höhe für öffnen, schließen oder Sonnenschutz gefahren, bleibt die Automatik allerdings bestehen.
 
 #### Extra-Einstellungen
-![mainExtraExtra](img/de/mainExtraExtra.png)
+![mainExtraExtra](img/mainExtraExtra.png)
 
 **Rollladen Verzögerung bei Fenster öffnen (s)** *Parameter um das Öffnen des Rollladens zu verzögern, nachdem das Fenster/Türe geöffnet wurde (in Sekunden)*
 
@@ -651,7 +652,7 @@ automatisch angefahrenen, setzt die Automatik aus!
 **In Zwischenposition fahren und später komplett schliessen** *Bei Aktivierung wird **Rollladenhöhe in der Zwischenposition** sichtbar. Der Rollladen fährt dann beim Schließen in die eingestellte Zwischenposition und schließt später komplett*
 
 #### Alarm Einstellung
-![mainExtraAlarm](img/de/mainExtraAlarm.png)
+![mainExtraAlarm](img/mainExtraAlarm.png)
 
 Hier werden die über [Alarm-Einstellungen](#alarm-einstellungen) vordefinierten Alarme für den aktuellen Rollladen aktiviert oder deaktiviert. 
 
@@ -673,7 +674,7 @@ Shuttercontrol legt verschiedene Datenpunkte unter folgenden Ordnern an:
 ---
 ### shuttercontrol0control
 
-![datapointscontrol](img/de/datapointscontrol.png)
+![datapointscontrol](img/datapointscontrol.png)
 
 Datenpunkte zur Steuerung verschiedener Funktionen wie:
 * Holiday  
@@ -747,7 +748,7 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 Datenpunkte zur Anzeige berechneter Werte und zur Überprüfung von konfigurierten
 Zeiten:
 
-![datapointsinfo](img/de/datapointsinfo.png)
+![datapointsinfo](img/datapointsinfo.png)
 
 
 _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
@@ -757,7 +758,7 @@ _[Zurück zum Anfang](#dokumentation-und-anleitung-für-shuttercontrol)_
 
 
 ### shuttercontrol0shutters
-![datapointsshutters](img/de/datapointsshutters.png)
+![datapointsshutters](img/datapointsshutters.png)
 
 * autoDown  
 *Für jeden Rollladen kann hier das automatische Schließen mit ```false```deaktiviert 
